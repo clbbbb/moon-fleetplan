@@ -1,0 +1,63 @@
+// Generated using `moon info`, DON'T EDIT IT
+package "clbbbb/moon-fleetplan"
+
+import {
+  "moonbitlang/core/debug",
+}
+
+// Values
+pub fn verify(Problem, Array[Array[Int32]]) -> Verification
+
+// Errors
+pub(all) suberror InputError {
+  Invalid(String)
+}
+
+// Types and methods
+pub(all) struct Agent {
+  id : String
+  start : Int32
+  goal : Int32
+}
+
+pub(all) struct Closure {
+  cell : Int32
+  start : Int32
+  end : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Issue {
+  kind : String
+  tick : Int32
+  agent : Int32
+  other : Int32
+  cell : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Metrics {
+  sum_of_costs : Int32
+  makespan : Int32
+}
+
+pub struct Problem {
+  width : Int32
+  height : Int32
+  rows : ArrayView[String]
+  agents : ArrayView[Agent]
+  closures : ArrayView[Closure]
+  horizon : Int32
+  // private fields
+}
+pub fn Problem::new(Array[String], Array[Agent], Array[Closure], Int32) -> Self raise InputError
+
+#derive(Eq, @debug.Debug)
+pub(all) enum Verification {
+  Valid(Metrics)
+  Violation(Issue)
+}
+
+// Type aliases
+
+// Traits
