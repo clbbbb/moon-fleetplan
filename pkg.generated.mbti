@@ -11,11 +11,15 @@ pub fn import_movingai(String, String, Int32, Int32) -> Problem raise InputError
 
 pub fn paths_from_json(@json.Json) -> Array[Array[Int32]] raise InputError
 
+pub fn replay_json(Problem, Array[Array[Int32]]) -> @json.Json raise InputError
+
 pub fn solve_cbs(Problem, Int32) -> SolveResult
 
 pub fn solve_prioritized(Problem, Int32) -> SolveResult
 
 pub fn verify(Problem, Array[Array[Int32]]) -> Verification
+
+pub fn with_closures(Problem, Array[Closure]) -> Problem raise InputError
 
 // Errors
 pub(all) suberror InputError {

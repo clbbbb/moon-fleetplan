@@ -121,6 +121,13 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
       println(
         compare(@fleet.Problem::from_json(load_json(problem)), parse_nat(limit)).stringify(),
       )
+    ["replay", problem, routes] =>
+      println(
+        @fleet.replay_json(
+          @fleet.Problem::from_json(load_json(problem)),
+          @fleet.paths_from_json(load_json(routes)),
+        ).stringify(),
+      )
     ["movingai", map, scene, count, horizon] =>
       println(
         @fleet.import_movingai(
@@ -143,7 +150,7 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
     }
     [] | ["--help"] =>
       println(
-        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
+        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
       )
     _ => raise @fleet.Invalid("unknown command or argument count; use --help")
   }
