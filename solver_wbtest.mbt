@@ -1,0 +1,58 @@
+///|
+test "CBS solves side-pocket passing at sum of costs seven" {
+  let scenario = Problem::new(
+    ["...", "#.#"],
+    [{ id: "A", start: 0, goal: 2, }, { id: "B", start: 2, goal: 0, }],
+    [],
+    8,
+  )
+  guard solve_cbs(scenario, 10000) is Solved(paths, metrics, _) else {
+    fail("no CBS solution")
+  }
+  assert_eq(metrics.sum_of_costs, 7)
+  assert_eq(metrics.makespan, 4)
+  assert_eq(verify(scenario, paths), Valid(metrics))
+  assert_true(solve_prioritized(scenario, 10000) is PriorityFailed(_, _))
+}
+
+///|
+test "CBS distinguishes horizon exhaustion and budget exhaustion" {
+  let scenario = Problem::new(
+    ["..."],
+    [{ id: "A", start: 0, goal: 2, }, { id: "B", start: 2, goal: 0, }],
+    [],
+    4,
+  )
+  assert_true(solve_cbs(scenario, 0) is BudgetExceeded(_))
+  assert_true(solve_cbs(scenario, 10000) is NoSolutionWithinHorizon(_))
+}
+
+///|
+test "goal must remain available after the route ends" {
+  let scenario = Problem::new(
+    ["..."],
+    [{ id: "A", start: 0, goal: 2, }],
+    [{ cell: 2, start: 3, end: 4, }],
+    7,
+  )
+  guard solve_cbs(scenario, 1000) is Solved(paths, metrics, _) else {
+    fail("no solution")
+  }
+  assert_eq(metrics.makespan, 5)
+  assert_eq(verify(scenario, paths), Valid(metrics))
+}
+
+///|
+test "independent verification rejects opposite edge traversal" {
+  let scenario = Problem::new(
+    [".."],
+    [{ id: "A", start: 0, goal: 1, }, { id: "B", start: 1, goal: 0, }],
+    [],
+    3,
+  )
+  guard verify(scenario, [[0, 1], [1, 0]]) is Violation(issue) else {
+    fail("swap accepted")
+  }
+  assert_eq(issue.kind, "swap")
+  assert_eq(issue.tick, 1)
+}

@@ -6,6 +6,10 @@ import {
 }
 
 // Values
+pub fn solve_cbs(Problem, Int32) -> SolveResult
+
+pub fn solve_prioritized(Problem, Int32) -> SolveResult
+
 pub fn verify(Problem, Array[Array[Int32]]) -> Verification
 
 // Errors
@@ -51,6 +55,14 @@ pub struct Problem {
   // private fields
 }
 pub fn Problem::new(Array[String], Array[Agent], Array[Closure], Int32) -> Self raise InputError
+
+#derive(@debug.Debug)
+pub(all) enum SolveResult {
+  Solved(Array[Array[Int32]], Metrics, Int32)
+  NoSolutionWithinHorizon(Int32)
+  PriorityFailed(Int32, Int32)
+  BudgetExceeded(Int32)
+}
 
 #derive(Eq, @debug.Debug)
 pub(all) enum Verification {
