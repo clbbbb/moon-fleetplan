@@ -25,6 +25,8 @@ pub fn repair_routes(Problem, Array[Array[Int32]], Int32, Array[Closure], Int32)
 
 pub fn replay_json(Problem, Array[Array[Int32]]) -> @json.Json raise InputError
 
+pub fn run_suite(SuiteSpec, () -> Double) -> SuiteReport raise InputError
+
 pub fn run_waves(WaveProgram, AssignmentObjective, Int32) -> WaveReport raise InputError
 
 pub fn solve_cbs(Problem, Int32) -> SolveResult
@@ -201,6 +203,40 @@ pub(all) struct NetworkReport {
 }
 pub fn NetworkReport::json(Self) -> @json.Json
 
+pub(all) struct PairedSummary {
+  group : String
+  vehicles : Int32
+  planner : Planner
+  reference : Planner
+  pairs : Int32
+  candidate_only : Int32
+  reference_only : Int32
+  neither : Int32
+  improved : Int32
+  tied : Int32
+  worsened : Int32
+  cost_delta : Percentiles?
+  makespan_delta : Percentiles?
+}
+
+#derive(@debug.Debug)
+pub(all) struct Percentiles {
+  min : Double
+  median : Double
+  p95 : Double
+  max : Double
+}
+
+#derive(Eq, Hash, @debug.Debug)
+pub(all) enum Planner {
+  Prioritized
+  SafeIntervals
+  ConflictSearch
+  Hybrid
+}
+pub fn Planner::from_name(String) -> Self raise InputError
+pub fn Planner::name(Self) -> String
+
 pub struct Problem {
   width : Int32
   height : Int32
@@ -270,6 +306,41 @@ pub(all) enum SolveResult {
 }
 pub fn SolveResult::json(Self) -> @json.Json
 
+pub(all) struct SuiteCase {
+  id : String
+  group : String
+  problem : Problem
+  budget : Int32
+}
+
+pub(all) struct SuiteReport {
+  trials : Array[Trial]
+  summaries : Array[SuiteSummary]
+  comparisons : Array[PairedSummary]
+}
+pub fn SuiteReport::json(Self) -> @json.Json
+
+pub(all) struct SuiteSpec {
+  cases : Array[SuiteCase]
+  planners : Array[Planner]
+  reference : Planner
+}
+pub fn SuiteSpec::from_json(@json.Json) -> Self raise InputError
+
+pub(all) struct SuiteSummary {
+  group : String
+  vehicles : Int32
+  planner : Planner
+  attempts : Int32
+  feasible : Int32
+  proven_infeasible : Int32
+  budget_limited : Int32
+  priority_failed : Int32
+  certified : Int32
+  elapsed : Percentiles?
+  expansions : Percentiles?
+}
+
 #derive(@debug.Debug)
 pub(all) struct TickLoad {
   tick : Int32
@@ -291,6 +362,25 @@ pub(all) struct TrafficReport {
   peak_wait_tick : Int32
 }
 pub fn TrafficReport::json(Self) -> @json.Json
+
+pub(all) struct Trial {
+  scenario : String
+  group : String
+  vehicles : Int32
+  planner : Planner
+  outcome : TrialOutcome
+  expansions : Int32
+  elapsed_ms : Double
+  optimal : Bool
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum TrialOutcome {
+  Feasible(Metrics)
+  NoFeasibleRoute
+  SearchLimit
+  PriorityOrderFailed(Int32)
+}
 
 #derive(Eq, @debug.Debug)
 pub(all) struct Vehicle {
