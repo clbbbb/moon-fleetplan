@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "rows": [".....", "....."],
+  "vehicles": [{"id": "left", "start": 0}, {"id": "right", "start": 4}],
+  "jobs": [{"id": "east", "cell": 9}, {"id": "west", "cell": 5}],
+  "horizon": 12
+}

@@ -11,6 +11,8 @@ pub fn closures_from_json(@json.Json) -> Array[Closure] raise InputError
 
 pub fn compare_closure_impact(Problem, Array[Closure], Int32) -> ClosureImpact raise InputError
 
+pub fn dispatch(Dispatch, AssignmentObjective, Int32) -> DispatchResult raise InputError
+
 pub fn import_movingai(String, String, Int32, Int32, map_name? : String) -> Problem raise InputError
 
 pub fn paths_from_json(@json.Json) -> Array[Array[Int32]] raise InputError
@@ -53,6 +55,21 @@ pub(all) struct AgentImpact {
   changed : Bool
 }
 
+#derive(Eq, @debug.Debug)
+pub(all) struct AssignedJob {
+  vehicle : String
+  job : String
+  start : Int32
+  goal : Int32
+  static_distance : Int32
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum AssignmentObjective {
+  MinimumTotalDistance
+  MinimumWorstDistance
+}
+
 pub(all) struct Closure {
   cell : Int32
   start : Int32
@@ -67,6 +84,31 @@ pub(all) struct ClosureImpact {
   changes : Array[AgentImpact]
 }
 pub fn ClosureImpact::json(Self) -> @json.Json
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Destination {
+  id : String
+  cell : Int32
+  eligible : Array[String]
+}
+
+pub(all) struct Dispatch {
+  rows : Array[String]
+  vehicles : Array[Vehicle]
+  jobs : Array[Destination]
+  closures : Array[Closure]
+  horizon : Int32
+}
+pub fn Dispatch::from_json(@json.Json) -> Self raise InputError
+
+pub(all) struct DispatchResult {
+  assigned : Array[AssignedJob]
+  min_total : Int32?
+  max_distance : Int32?
+  routes : SolveResult?
+  scenario : Problem?
+}
+pub fn DispatchResult::json(Self) -> @json.Json
 
 #derive(@debug.Debug)
 pub(all) struct HybridResult {
@@ -143,6 +185,12 @@ pub(all) enum SolveResult {
   BudgetExceeded(Int32)
 }
 pub fn SolveResult::json(Self) -> @json.Json
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Vehicle {
+  id : String
+  start : Int32
+}
 
 #derive(Eq, @debug.Debug)
 pub(all) enum Verification {

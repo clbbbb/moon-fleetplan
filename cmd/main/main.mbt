@@ -136,6 +136,22 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
         .json()
         .stringify(),
       )
+    ["dispatch", objective, input, limit] => {
+      let criterion : @fleet.AssignmentObjective = match objective {
+        "total" => MinimumTotalDistance
+        "worst" => MinimumWorstDistance
+        _ => raise @fleet.Invalid("assignment objective must be total or worst")
+      }
+      println(
+        @fleet.dispatch(
+          @fleet.Dispatch::from_json(load_json(input)),
+          criterion,
+          parse_nat(limit),
+        )
+        .json()
+        .stringify(),
+      )
+    }
     ["repair", problem, routes, tick, closures, limit] =>
       println(
         @fleet.repair_routes(
@@ -179,7 +195,7 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
     }
     [] | ["--help"] =>
       println(
-        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nimpact PROBLEM CLOSURES LIMIT\nrepair PROBLEM ROUTES TICK CLOSURES LIMIT\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
+        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nimpact PROBLEM CLOSURES LIMIT\ndispatch OBJECTIVE INPUT LIMIT\nrepair PROBLEM ROUTES TICK CLOSURES LIMIT\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
       )
     _ => raise @fleet.Invalid("unknown command or argument count; use --help")
   }
