@@ -15,6 +15,8 @@ pub fn import_movingai(String, String, Int32, Int32, map_name? : String) -> Prob
 
 pub fn paths_from_json(@json.Json) -> Array[Array[Int32]] raise InputError
 
+pub fn repair_routes(Problem, Array[Array[Int32]], Int32, Array[Closure], Int32) -> RepairReport raise InputError
+
 pub fn replay_json(Problem, Array[Array[Int32]]) -> @json.Json raise InputError
 
 pub fn solve_cbs(Problem, Int32) -> SolveResult
@@ -102,6 +104,36 @@ pub struct Problem {
 pub fn Problem::from_json(@json.Json) -> Self raise InputError
 pub fn Problem::json(Self) -> @json.Json
 pub fn Problem::new(Array[String], Array[Agent], Array[Closure], Int32) -> Self raise InputError
+
+pub(all) struct RepairReport {
+  from_tick : Int32
+  scenario : Problem
+  status : RepairStatus
+  routes : Array[Array[Int32]]?
+  metrics : Metrics?
+  first_obstruction : Issue?
+  agents : Array[ReplanAgent]
+  expansions : Int32
+}
+pub fn RepairReport::json(Self) -> @json.Json
+
+#derive(@debug.Debug)
+pub(all) enum RepairStatus {
+  Preserved
+  Replanned
+  SearchLimited
+  Infeasible
+  SnapshotBlocked(Issue)
+}
+
+#derive(@debug.Debug)
+pub(all) struct ReplanAgent {
+  id : String
+  cell : Int32
+  old_arrival : Int32
+  new_arrival : Int32?
+  first_changed_tick : Int32?
+}
 
 #derive(@debug.Debug)
 pub(all) enum SolveResult {

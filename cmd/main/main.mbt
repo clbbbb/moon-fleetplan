@@ -136,6 +136,18 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
         .json()
         .stringify(),
       )
+    ["repair", problem, routes, tick, closures, limit] =>
+      println(
+        @fleet.repair_routes(
+          @fleet.Problem::from_json(load_json(problem)),
+          @fleet.paths_from_json(load_json(routes)),
+          parse_nat(tick),
+          @fleet.closures_from_json(load_json(closures)),
+          parse_nat(limit),
+        )
+        .json()
+        .stringify(),
+      )
     ["replay", problem, routes] =>
       println(
         @fleet.replay_json(
@@ -167,7 +179,7 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
     }
     [] | ["--help"] =>
       println(
-        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nimpact PROBLEM CLOSURES LIMIT\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
+        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nimpact PROBLEM CLOSURES LIMIT\nrepair PROBLEM ROUTES TICK CLOSURES LIMIT\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
       )
     _ => raise @fleet.Invalid("unknown command or argument count; use --help")
   }
