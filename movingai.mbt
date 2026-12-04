@@ -47,6 +47,7 @@ pub fn import_movingai(
   scenario : String,
   count : Int32,
   horizon : Int32,
+  map_name? : String,
 ) -> Problem raise InputError {
   guard count > 0 && count <= 128 else { raise Invalid("invalid agent count") }
   let lines = map.split("\n").map(line => line.to_owned()).collect()
@@ -93,6 +94,9 @@ pub fn import_movingai(
       decimal(columns[2]) == width &&
       decimal(columns[3]) == height else {
       raise Invalid("scenario row dimensions do not match map")
+    }
+    if map_name is Some(expected) && columns[1] != expected {
+      raise Invalid("scenario row names a different map: " + columns[1])
     }
     let sx = decimal(columns[4])
     let sy = decimal(columns[5])

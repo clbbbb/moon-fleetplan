@@ -11,7 +11,7 @@ pub fn closures_from_json(@json.Json) -> Array[Closure] raise InputError
 
 pub fn compare_closure_impact(Problem, Array[Closure], Int32) -> ClosureImpact raise InputError
 
-pub fn import_movingai(String, String, Int32, Int32) -> Problem raise InputError
+pub fn import_movingai(String, String, Int32, Int32, map_name? : String) -> Problem raise InputError
 
 pub fn paths_from_json(@json.Json) -> Array[Array[Int32]] raise InputError
 

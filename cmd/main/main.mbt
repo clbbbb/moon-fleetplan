@@ -27,6 +27,10 @@ extern "js" fn fail_command(message : String, status : Int32) -> Unit =
   #| (message, status) => { process.stderr.write(message + "\n"); process.exitCode = status; }
 
 ///|
+extern "js" fn basename(path : String) -> String =
+  #| path => require("node:path").basename(path)
+
+///|
 extern "js" fn now_ms() -> Double =
   #| () => performance.now()
 
@@ -146,6 +150,7 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
           read_text(scene),
           parse_nat(count),
           parse_nat(horizon),
+          map_name=basename(map),
         )
         .json()
         .stringify(),
@@ -156,6 +161,7 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
         read_text(scene),
         parse_nat(count),
         parse_nat(horizon),
+        map_name=basename(map),
       )
       println(compare(problem, parse_nat(limit)).stringify())
     }
