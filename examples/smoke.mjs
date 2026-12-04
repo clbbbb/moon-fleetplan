@@ -22,6 +22,15 @@ try {
   assert.equal(compare.priority.status, "priority_failed");
   assert.equal(compare.cbs.status, "solved");
   assert.ok(compare.cbs.makespan > plan.makespan);
+  const repaired = run("repair", open, path, "1", "examples/closures.json", "10000");
+  assert.equal(repaired.status, "replanned");
+  assert.deepEqual(repaired.paths[0].slice(0, 2), plan.paths[0].slice(0, 2));
+  assert.equal(run("traffic", open, path).total_wait, 1);
+  assert.equal(run("network", open, "0").bottlenecks[0].cell, 1);
+  assert.equal(run("monitor", open, path, "examples/observations.json").collisions, 1);
+  assert.equal(run("dispatch", "total", "examples/dispatch.json", "10000").static_total_distance, 2);
+  assert.equal(run("waves", "examples/waves.json", "10000").completed_waves, 2);
+  assert.equal(run("plan", "interval", open, "10000").status, "priority_failed");
   const rejected = spawnSync(process.execPath, [cli, "verify", closed, path], { encoding: "utf8" });
   assert.equal(rejected.status, 2);
   assert.equal(JSON.parse(rejected.stdout).kind, "blocked");

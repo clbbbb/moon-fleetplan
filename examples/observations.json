@@ -1,0 +1,12 @@
+{
+  "version": 1,
+  "first_tick": 0,
+  "last_tick": 4,
+  "issue_limit": 20,
+  "frames": [
+    {"tick": 0, "positions": [{"vehicle": "A", "cell": 0}, {"vehicle": "B", "cell": 2}]},
+    {"tick": 1, "positions": [{"vehicle": "A", "cell": 1}, {"vehicle": "B", "cell": 2}]},
+    {"tick": 2, "positions": [{"vehicle": "A", "cell": 1}, {"vehicle": "B", "cell": 1}]},
+    {"tick": 4, "positions": [{"vehicle": "A", "cell": 2}, {"vehicle": "B", "cell": 0}]}
+  ]
+}
