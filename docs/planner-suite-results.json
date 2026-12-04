@@ -1,1 +1,3889 @@
-{"version":1,"trials":[{"scenario":"empty-16-16-1-4","group":"empty-16-16","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":47,"makespan":20,"status":"solved"},"expansions":51,"elapsed_ms":16.89519999999999,"optimal":false},{"scenario":"empty-16-16-1-4","group":"empty-16-16","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":47,"makespan":20,"status":"solved"},"expansions":51,"elapsed_ms":43.890799999999984,"optimal":false},{"scenario":"empty-16-16-1-4","group":"empty-16-16","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":47,"makespan":20,"status":"solved"},"expansions":52,"elapsed_ms":3.061399999999992,"optimal":true},{"scenario":"empty-16-16-1-4","group":"empty-16-16","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":47,"makespan":20,"status":"solved"},"expansions":103,"elapsed_ms":5.546899999999994,"optimal":true},{"scenario":"empty-16-16-1-8","group":"empty-16-16","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":84,"makespan":20,"status":"solved"},"expansions":97,"elapsed_ms":16.798299999999983,"optimal":false},{"scenario":"empty-16-16-1-8","group":"empty-16-16","vehicles":8,"planner":"cbs","outcome":{"sum_of_costs":84,"makespan":20,"status":"solved"},"expansions":434,"elapsed_ms":5.996099999999956,"optimal":true},{"scenario":"empty-16-16-1-8","group":"empty-16-16","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":84,"makespan":20,"status":"solved"},"expansions":531,"elapsed_ms":12.954799999999977,"optimal":true},{"scenario":"empty-16-16-1-8","group":"empty-16-16","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":84,"makespan":20,"status":"solved"},"expansions":97,"elapsed_ms":3.9803999999999746,"optimal":false},{"scenario":"empty-16-16-1-16","group":"empty-16-16","vehicles":16,"planner":"cbs","outcome":{"sum_of_costs":152,"makespan":20,"status":"solved"},"expansions":617,"elapsed_ms":6.741700000000037,"optimal":true},{"scenario":"empty-16-16-1-16","group":"empty-16-16","vehicles":16,"planner":"hybrid","outcome":{"sum_of_costs":152,"makespan":20,"status":"solved"},"expansions":852,"elapsed_ms":12.590599999999995,"optimal":true},{"scenario":"empty-16-16-1-16","group":"empty-16-16","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":155,"makespan":20,"status":"solved"},"expansions":235,"elapsed_ms":6.380899999999997,"optimal":false},{"scenario":"empty-16-16-1-16","group":"empty-16-16","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":155,"makespan":20,"status":"solved"},"expansions":203,"elapsed_ms":17.951700000000017,"optimal":false},{"scenario":"empty-16-16-1-32","group":"empty-16-16","vehicles":32,"planner":"hybrid","outcome":{"sum_of_costs":344,"makespan":20,"status":"solved"},"expansions":20000,"elapsed_ms":190.38510000000002,"optimal":false},{"scenario":"empty-16-16-1-32","group":"empty-16-16","vehicles":32,"planner":"priority","outcome":{"sum_of_costs":344,"makespan":20,"status":"solved"},"expansions":1068,"elapsed_ms":8.167900000000031,"optimal":false},{"scenario":"empty-16-16-1-32","group":"empty-16-16","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":344,"makespan":20,"status":"solved"},"expansions":601,"elapsed_ms":40.468099999999936,"optimal":false},{"scenario":"empty-16-16-1-32","group":"empty-16-16","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":142.3551000000001,"optimal":false},{"scenario":"empty-16-16-2-4","group":"empty-16-16","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":57,"makespan":17,"status":"solved"},"expansions":78,"elapsed_ms":0.8269000000000233,"optimal":false},{"scenario":"empty-16-16-2-4","group":"empty-16-16","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":57,"makespan":17,"status":"solved"},"expansions":78,"elapsed_ms":4.448099999999954,"optimal":false},{"scenario":"empty-16-16-2-4","group":"empty-16-16","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":57,"makespan":17,"status":"solved"},"expansions":311,"elapsed_ms":1.570600000000013,"optimal":true},{"scenario":"empty-16-16-2-4","group":"empty-16-16","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":57,"makespan":17,"status":"solved"},"expansions":389,"elapsed_ms":2.5009999999999764,"optimal":true},{"scenario":"empty-16-16-2-8","group":"empty-16-16","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":95,"makespan":17,"status":"solved"},"expansions":120,"elapsed_ms":9.152399999999943,"optimal":false},{"scenario":"empty-16-16-2-8","group":"empty-16-16","vehicles":8,"planner":"cbs","outcome":{"sum_of_costs":95,"makespan":17,"status":"solved"},"expansions":353,"elapsed_ms":1.8999000000000024,"optimal":true},{"scenario":"empty-16-16-2-8","group":"empty-16-16","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":95,"makespan":17,"status":"solved"},"expansions":473,"elapsed_ms":5.471599999999967,"optimal":true},{"scenario":"empty-16-16-2-8","group":"empty-16-16","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":95,"makespan":17,"status":"solved"},"expansions":120,"elapsed_ms":1.5558000000000902,"optimal":false},{"scenario":"empty-16-16-2-16","group":"empty-16-16","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":220.74720000000002,"optimal":false},{"scenario":"empty-16-16-2-16","group":"empty-16-16","vehicles":16,"planner":"hybrid","outcome":{"sum_of_costs":194,"makespan":20,"status":"solved"},"expansions":20000,"elapsed_ms":152.1341,"optimal":false},{"scenario":"empty-16-16-2-16","group":"empty-16-16","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":194,"makespan":20,"status":"solved"},"expansions":261,"elapsed_ms":4.802400000000034,"optimal":false},{"scenario":"empty-16-16-2-16","group":"empty-16-16","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":194,"makespan":20,"status":"solved"},"expansions":253,"elapsed_ms":16.740800000000036,"optimal":false},{"scenario":"empty-16-16-2-32","group":"empty-16-16","vehicles":32,"planner":"hybrid","outcome":{"sum_of_costs":408,"makespan":22,"status":"solved"},"expansions":20000,"elapsed_ms":149.42020000000002,"optimal":false},{"scenario":"empty-16-16-2-32","group":"empty-16-16","vehicles":32,"planner":"priority","outcome":{"sum_of_costs":408,"makespan":22,"status":"solved"},"expansions":1718,"elapsed_ms":6.688000000000102,"optimal":false},{"scenario":"empty-16-16-2-32","group":"empty-16-16","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":408,"makespan":22,"status":"solved"},"expansions":908,"elapsed_ms":50.49510000000009,"optimal":false},{"scenario":"empty-16-16-2-32","group":"empty-16-16","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":164.7068999999999,"optimal":false},{"scenario":"empty-16-16-3-4","group":"empty-16-16","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":52,"makespan":22,"status":"solved"},"expansions":56,"elapsed_ms":0.5118000000002212,"optimal":false},{"scenario":"empty-16-16-3-4","group":"empty-16-16","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":52,"makespan":22,"status":"solved"},"expansions":56,"elapsed_ms":2.1837000000000444,"optimal":false},{"scenario":"empty-16-16-3-4","group":"empty-16-16","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":52,"makespan":22,"status":"solved"},"expansions":57,"elapsed_ms":0.24749999999994543,"optimal":true},{"scenario":"empty-16-16-3-4","group":"empty-16-16","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":52,"makespan":22,"status":"solved"},"expansions":113,"elapsed_ms":0.7588000000000648,"optimal":true},{"scenario":"empty-16-16-3-8","group":"empty-16-16","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":111,"makespan":22,"status":"solved"},"expansions":119,"elapsed_ms":10.000600000000077,"optimal":false},{"scenario":"empty-16-16-3-8","group":"empty-16-16","vehicles":8,"planner":"cbs","outcome":{"sum_of_costs":111,"makespan":22,"status":"solved"},"expansions":685,"elapsed_ms":5.589199999999892,"optimal":true},{"scenario":"empty-16-16-3-8","group":"empty-16-16","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":111,"makespan":22,"status":"solved"},"expansions":804,"elapsed_ms":6.006099999999833,"optimal":true},{"scenario":"empty-16-16-3-8","group":"empty-16-16","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":111,"makespan":22,"status":"solved"},"expansions":119,"elapsed_ms":1.7789999999999964,"optimal":false},{"scenario":"empty-16-16-3-16","group":"empty-16-16","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":98.6117999999999,"optimal":false},{"scenario":"empty-16-16-3-16","group":"empty-16-16","vehicles":16,"planner":"hybrid","outcome":{"sum_of_costs":223,"makespan":22,"status":"solved"},"expansions":20000,"elapsed_ms":113.00739999999996,"optimal":false},{"scenario":"empty-16-16-3-16","group":"empty-16-16","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":223,"makespan":22,"status":"solved"},"expansions":622,"elapsed_ms":2.838000000000193,"optimal":false},{"scenario":"empty-16-16-3-16","group":"empty-16-16","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":223,"makespan":22,"status":"solved"},"expansions":319,"elapsed_ms":15.941299999999956,"optimal":false},{"scenario":"empty-16-16-3-32","group":"empty-16-16","vehicles":32,"planner":"hybrid","outcome":{"sum_of_costs":443,"makespan":22,"status":"solved"},"expansions":20000,"elapsed_ms":181.519,"optimal":false},{"scenario":"empty-16-16-3-32","group":"empty-16-16","vehicles":32,"planner":"priority","outcome":{"sum_of_costs":443,"makespan":22,"status":"solved"},"expansions":1758,"elapsed_ms":15.137699999999995,"optimal":false},{"scenario":"empty-16-16-3-32","group":"empty-16-16","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":445,"makespan":22,"status":"solved"},"expansions":832,"elapsed_ms":62.45069999999987,"optimal":false},{"scenario":"empty-16-16-3-32","group":"empty-16-16","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":155.6085999999998,"optimal":false},{"scenario":"room-32-32-4-1-4","group":"room-32-32-4","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":128,"makespan":41,"status":"solved"},"expansions":137,"elapsed_ms":1.7337999999999738,"optimal":false},{"scenario":"room-32-32-4-1-4","group":"room-32-32-4","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":128,"makespan":41,"status":"solved"},"expansions":137,"elapsed_ms":9.173099999999977,"optimal":false},{"scenario":"room-32-32-4-1-4","group":"room-32-32-4","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":128,"makespan":41,"status":"solved"},"expansions":199,"elapsed_ms":1.0314000000003034,"optimal":true},{"scenario":"room-32-32-4-1-4","group":"room-32-32-4","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":128,"makespan":41,"status":"solved"},"expansions":336,"elapsed_ms":1.7525000000000546,"optimal":true},{"scenario":"room-32-32-4-1-8","group":"room-32-32-4","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":258,"makespan":43,"status":"solved"},"expansions":270,"elapsed_ms":14.66549999999961,"optimal":false},{"scenario":"room-32-32-4-1-8","group":"room-32-32-4","vehicles":8,"planner":"cbs","outcome":{"sum_of_costs":258,"makespan":43,"status":"solved"},"expansions":614,"elapsed_ms":4.637499999999818,"optimal":true},{"scenario":"room-32-32-4-1-8","group":"room-32-32-4","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":258,"makespan":43,"status":"solved"},"expansions":885,"elapsed_ms":8.08789999999999,"optimal":true},{"scenario":"room-32-32-4-1-8","group":"room-32-32-4","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":258,"makespan":43,"status":"solved"},"expansions":271,"elapsed_ms":3.6174000000000888,"optimal":false},{"scenario":"room-32-32-4-1-16","group":"room-32-32-4","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":108.99179999999978,"optimal":false},{"scenario":"room-32-32-4-1-16","group":"room-32-32-4","vehicles":16,"planner":"hybrid","outcome":{"sum_of_costs":500,"makespan":48,"status":"solved"},"expansions":20000,"elapsed_ms":117.22620000000006,"optimal":false},{"scenario":"room-32-32-4-1-16","group":"room-32-32-4","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":500,"makespan":48,"status":"solved"},"expansions":866,"elapsed_ms":7.321900000000369,"optimal":false},{"scenario":"room-32-32-4-1-16","group":"room-32-32-4","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":500,"makespan":48,"status":"solved"},"expansions":645,"elapsed_ms":32.71680000000015,"optimal":false},{"scenario":"room-32-32-4-1-32","group":"room-32-32-4","vehicles":32,"planner":"hybrid","outcome":{"sum_of_costs":901,"makespan":50,"status":"solved"},"expansions":20000,"elapsed_ms":105.95070000000032,"optimal":false},{"scenario":"room-32-32-4-1-32","group":"room-32-32-4","vehicles":32,"planner":"priority","outcome":{"sum_of_costs":901,"makespan":50,"status":"solved"},"expansions":2472,"elapsed_ms":11.864000000000033,"optimal":false},{"scenario":"room-32-32-4-1-32","group":"room-32-32-4","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":899,"makespan":50,"status":"solved"},"expansions":1355,"elapsed_ms":74.86079999999993,"optimal":false},{"scenario":"room-32-32-4-1-32","group":"room-32-32-4","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":98.74389999999994,"optimal":false},{"scenario":"room-32-32-4-2-4","group":"room-32-32-4","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":133,"makespan":48,"status":"solved"},"expansions":137,"elapsed_ms":0.8155000000001564,"optimal":false},{"scenario":"room-32-32-4-2-4","group":"room-32-32-4","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":133,"makespan":48,"status":"solved"},"expansions":137,"elapsed_ms":3.6588000000001557,"optimal":false},{"scenario":"room-32-32-4-2-4","group":"room-32-32-4","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":133,"makespan":48,"status":"solved"},"expansions":138,"elapsed_ms":0.5169000000000779,"optimal":true},{"scenario":"room-32-32-4-2-4","group":"room-32-32-4","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":133,"makespan":48,"status":"solved"},"expansions":275,"elapsed_ms":1.2440000000001419,"optimal":true},{"scenario":"room-32-32-4-2-8","group":"room-32-32-4","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":259,"makespan":48,"status":"solved"},"expansions":542,"elapsed_ms":21.939699999999903,"optimal":false},{"scenario":"room-32-32-4-2-8","group":"room-32-32-4","vehicles":8,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":61.29970000000003,"optimal":false},{"scenario":"room-32-32-4-2-8","group":"room-32-32-4","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":259,"makespan":48,"status":"solved"},"expansions":20000,"elapsed_ms":62.19869999999992,"optimal":false},{"scenario":"room-32-32-4-2-8","group":"room-32-32-4","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":259,"makespan":48,"status":"solved"},"expansions":4722,"elapsed_ms":13.636299999999665,"optimal":false},{"scenario":"room-32-32-4-2-16","group":"room-32-32-4","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":104.71900000000005,"optimal":false},{"scenario":"room-32-32-4-2-16","group":"room-32-32-4","vehicles":16,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":90.4695999999999,"optimal":false},{"scenario":"room-32-32-4-2-16","group":"room-32-32-4","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":495,"makespan":53,"status":"solved"},"expansions":5007,"elapsed_ms":19.42310000000043,"optimal":false},{"scenario":"room-32-32-4-2-16","group":"room-32-32-4","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":495,"makespan":53,"status":"solved"},"expansions":818,"elapsed_ms":41.39290000000028,"optimal":false},{"scenario":"room-32-32-4-2-32","group":"room-32-32-4","vehicles":32,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":92.70319999999992,"optimal":false},{"scenario":"room-32-32-4-2-32","group":"room-32-32-4","vehicles":32,"planner":"priority","outcome":{"sum_of_costs":1032,"makespan":53,"status":"solved"},"expansions":9639,"elapsed_ms":29.497100000000046,"optimal":false},{"scenario":"room-32-32-4-2-32","group":"room-32-32-4","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":1032,"makespan":53,"status":"solved"},"expansions":2106,"elapsed_ms":99.54310000000032,"optimal":false},{"scenario":"room-32-32-4-2-32","group":"room-32-32-4","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":102.28700000000026,"optimal":false},{"scenario":"room-32-32-4-3-4","group":"room-32-32-4","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":107,"makespan":34,"status":"solved"},"expansions":399,"elapsed_ms":1.6756999999997788,"optimal":false},{"scenario":"room-32-32-4-3-4","group":"room-32-32-4","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":107,"makespan":34,"status":"solved"},"expansions":163,"elapsed_ms":6.564100000000053,"optimal":false},{"scenario":"room-32-32-4-3-4","group":"room-32-32-4","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":104,"makespan":34,"status":"solved"},"expansions":3324,"elapsed_ms":9.807400000000143,"optimal":true},{"scenario":"room-32-32-4-3-4","group":"room-32-32-4","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":104,"makespan":34,"status":"solved"},"expansions":3723,"elapsed_ms":6.8663000000001375,"optimal":true},{"scenario":"room-32-32-4-3-8","group":"room-32-32-4","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":209,"makespan":38,"status":"solved"},"expansions":287,"elapsed_ms":9.211699999999837,"optimal":false},{"scenario":"room-32-32-4-3-8","group":"room-32-32-4","vehicles":8,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":63.06320000000005,"optimal":false},{"scenario":"room-32-32-4-3-8","group":"room-32-32-4","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":209,"makespan":38,"status":"solved"},"expansions":20000,"elapsed_ms":63.99499999999989,"optimal":false},{"scenario":"room-32-32-4-3-8","group":"room-32-32-4","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":209,"makespan":38,"status":"solved"},"expansions":553,"elapsed_ms":2.8057000000003427,"optimal":false},{"scenario":"room-32-32-4-3-16","group":"room-32-32-4","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":75.11469999999963,"optimal":false},{"scenario":"room-32-32-4-3-16","group":"room-32-32-4","vehicles":16,"planner":"hybrid","outcome":{"sum_of_costs":372,"makespan":38,"status":"solved"},"expansions":20000,"elapsed_ms":90.39730000000009,"optimal":false},{"scenario":"room-32-32-4-3-16","group":"room-32-32-4","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":372,"makespan":38,"status":"solved"},"expansions":833,"elapsed_ms":6.546600000000126,"optimal":false},{"scenario":"room-32-32-4-3-16","group":"room-32-32-4","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":372,"makespan":38,"status":"solved"},"expansions":477,"elapsed_ms":19.774599999999737,"optimal":false},{"scenario":"room-32-32-4-3-32","group":"room-32-32-4","vehicles":32,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":168.37469999999985,"optimal":false},{"scenario":"room-32-32-4-3-32","group":"room-32-32-4","vehicles":32,"planner":"priority","outcome":{"sum_of_costs":822,"makespan":48,"status":"solved"},"expansions":9688,"elapsed_ms":44.52400000000034,"optimal":false},{"scenario":"room-32-32-4-3-32","group":"room-32-32-4","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":812,"makespan":48,"status":"solved"},"expansions":1824,"elapsed_ms":75.24150000000009,"optimal":false},{"scenario":"room-32-32-4-3-32","group":"room-32-32-4","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":136.48800000000028,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":341,"makespan":174,"status":"solved"},"expansions":345,"elapsed_ms":4.699299999999312,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":341,"makespan":174,"status":"solved"},"expansions":345,"elapsed_ms":17.101599999999962,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":341,"makespan":174,"status":"solved"},"expansions":346,"elapsed_ms":4.51969999999983,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-1-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":341,"makespan":174,"status":"solved"},"expansions":691,"elapsed_ms":8.148199999999633,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-1-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":489,"makespan":174,"status":"solved"},"expansions":497,"elapsed_ms":33.24489999999969,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"cbs","outcome":{"sum_of_costs":489,"makespan":174,"status":"solved"},"expansions":498,"elapsed_ms":12.117599999999584,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-1-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":489,"makespan":174,"status":"solved"},"expansions":995,"elapsed_ms":14.329600000000028,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-1-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":489,"makespan":174,"status":"solved"},"expansions":497,"elapsed_ms":8.133100000000013,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":70.94610000000011,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":83.3130000000001,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"priority","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":69.07670000000053,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":1172,"makespan":174,"status":"solved"},"expansions":2637,"elapsed_ms":95.73739999999998,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":76.48350000000028,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"priority","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":80.51190000000042,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":2614,"makespan":174,"status":"solved"},"expansions":5960,"elapsed_ms":188.6247999999996,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-1-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":83.20679999999993,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":370,"makespan":150,"status":"solved"},"expansions":374,"elapsed_ms":3.623899999999594,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":370,"makespan":150,"status":"solved"},"expansions":374,"elapsed_ms":13.868500000000495,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":370,"makespan":150,"status":"solved"},"expansions":375,"elapsed_ms":4.4854999999997744,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-2-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":370,"makespan":150,"status":"solved"},"expansions":749,"elapsed_ms":9.231499999999869,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-2-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":638,"makespan":177,"status":"solved"},"expansions":646,"elapsed_ms":22.498199999999997,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"cbs","outcome":{"sum_of_costs":638,"makespan":177,"status":"solved"},"expansions":647,"elapsed_ms":8.660600000000159,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-2-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"hybrid","outcome":{"sum_of_costs":638,"makespan":177,"status":"solved"},"expansions":1293,"elapsed_ms":13.659500000000662,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-2-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"priority","outcome":{"sum_of_costs":638,"makespan":177,"status":"solved"},"expansions":646,"elapsed_ms":5.495899999999892,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":58.01839999999993,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"hybrid","outcome":{"sum_of_costs":1332,"makespan":177,"status":"solved"},"expansions":20000,"elapsed_ms":92.99659999999949,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"priority","outcome":{"sum_of_costs":1332,"makespan":177,"status":"solved"},"expansions":1456,"elapsed_ms":16.636599999999817,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":1332,"makespan":177,"status":"solved"},"expansions":1456,"elapsed_ms":64.49579999999969,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":101.90079999999944,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"priority","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":71.27599999999984,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":2858,"makespan":177,"status":"solved"},"expansions":7587,"elapsed_ms":239.1190999999999,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-2-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":86.83429999999953,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"priority","outcome":{"sum_of_costs":312,"makespan":167,"status":"solved"},"expansions":316,"elapsed_ms":4.593899999999849,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"interval","outcome":{"sum_of_costs":312,"makespan":167,"status":"solved"},"expansions":316,"elapsed_ms":12.545999999999367,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"cbs","outcome":{"sum_of_costs":312,"makespan":167,"status":"solved"},"expansions":317,"elapsed_ms":5.675999999999476,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-3-4","group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"hybrid","outcome":{"sum_of_costs":312,"makespan":167,"status":"solved"},"expansions":633,"elapsed_ms":9.332600000000639,"optimal":true},{"scenario":"warehouse-10-20-10-2-1-3-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"interval","outcome":{"sum_of_costs":552,"makespan":167,"status":"solved"},"expansions":3472,"elapsed_ms":87.11369999999988,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":61.620200000000295,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":52.373499999999694,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-8","group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"priority","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":61.34810000000016,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":84.14620000000014,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":76.50650000000041,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"priority","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":70.99569999999949,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-16","group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"interval","outcome":{"sum_of_costs":1236,"makespan":167,"status":"solved"},"expansions":4872,"elapsed_ms":129.7507000000005,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"hybrid","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":103.92109999999957,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"priority","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":75.69689999999991,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"interval","outcome":{"sum_of_costs":2681,"makespan":167,"status":"solved"},"expansions":7699,"elapsed_ms":283.9303,"optimal":false},{"scenario":"warehouse-10-20-10-2-1-3-32","group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"cbs","outcome":{"status":"budget_exceeded"},"expansions":20000,"elapsed_ms":75.81850000000031,"optimal":false}],"summaries":[{"group":"empty-16-16","vehicles":4,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":0.5118000000002212,"median":0.8269000000000233,"p95":16.89519999999999,"max":16.89519999999999},"expansions":{"min":51,"median":56,"p95":78,"max":78}},{"group":"empty-16-16","vehicles":4,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":2.1837000000000444,"median":4.448099999999954,"p95":43.890799999999984,"max":43.890799999999984},"expansions":{"min":51,"median":56,"p95":78,"max":78}},{"group":"empty-16-16","vehicles":4,"planner":"cbs","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":0.24749999999994543,"median":1.570600000000013,"p95":3.061399999999992,"max":3.061399999999992},"expansions":{"min":52,"median":57,"p95":311,"max":311}},{"group":"empty-16-16","vehicles":4,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":0.7588000000000648,"median":2.5009999999999764,"p95":5.546899999999994,"max":5.546899999999994},"expansions":{"min":103,"median":113,"p95":389,"max":389}},{"group":"empty-16-16","vehicles":8,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":1.5558000000000902,"median":1.7789999999999964,"p95":3.9803999999999746,"max":3.9803999999999746},"expansions":{"min":97,"median":119,"p95":120,"max":120}},{"group":"empty-16-16","vehicles":8,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":9.152399999999943,"median":10.000600000000077,"p95":16.798299999999983,"max":16.798299999999983},"expansions":{"min":97,"median":119,"p95":120,"max":120}},{"group":"empty-16-16","vehicles":8,"planner":"cbs","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":1.8999000000000024,"median":5.589199999999892,"p95":5.996099999999956,"max":5.996099999999956},"expansions":{"min":353,"median":434,"p95":685,"max":685}},{"group":"empty-16-16","vehicles":8,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":5.471599999999967,"median":6.006099999999833,"p95":12.954799999999977,"max":12.954799999999977},"expansions":{"min":473,"median":531,"p95":804,"max":804}},{"group":"empty-16-16","vehicles":16,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":2.838000000000193,"median":4.802400000000034,"p95":6.380899999999997,"max":6.380899999999997},"expansions":{"min":235,"median":261,"p95":622,"max":622}},{"group":"empty-16-16","vehicles":16,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":15.941299999999956,"median":16.740800000000036,"p95":17.951700000000017,"max":17.951700000000017},"expansions":{"min":203,"median":253,"p95":319,"max":319}},{"group":"empty-16-16","vehicles":16,"planner":"cbs","attempts":3,"feasible":1,"proven_infeasible":0,"budget_limited":2,"priority_failed":0,"certified":1,"elapsed_ms":{"min":6.741700000000037,"median":98.6117999999999,"p95":220.74720000000002,"max":220.74720000000002},"expansions":{"min":617,"median":20000,"p95":20000,"max":20000}},{"group":"empty-16-16","vehicles":16,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":1,"elapsed_ms":{"min":12.590599999999995,"median":113.00739999999996,"p95":152.1341,"max":152.1341},"expansions":{"min":852,"median":20000,"p95":20000,"max":20000}},{"group":"empty-16-16","vehicles":32,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":6.688000000000102,"median":8.167900000000031,"p95":15.137699999999995,"max":15.137699999999995},"expansions":{"min":1068,"median":1718,"p95":1758,"max":1758}},{"group":"empty-16-16","vehicles":32,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":40.468099999999936,"median":50.49510000000009,"p95":62.45069999999987,"max":62.45069999999987},"expansions":{"min":601,"median":832,"p95":908,"max":908}},{"group":"empty-16-16","vehicles":32,"planner":"cbs","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":142.3551000000001,"median":155.6085999999998,"p95":164.7068999999999,"max":164.7068999999999},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"empty-16-16","vehicles":32,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":149.42020000000002,"median":181.519,"p95":190.38510000000002,"max":190.38510000000002},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"room-32-32-4","vehicles":4,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":0.8155000000001564,"median":1.6756999999997788,"p95":1.7337999999999738,"max":1.7337999999999738},"expansions":{"min":137,"median":137,"p95":399,"max":399}},{"group":"room-32-32-4","vehicles":4,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":3.6588000000001557,"median":6.564100000000053,"p95":9.173099999999977,"max":9.173099999999977},"expansions":{"min":137,"median":137,"p95":163,"max":163}},{"group":"room-32-32-4","vehicles":4,"planner":"cbs","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":0.5169000000000779,"median":1.0314000000003034,"p95":9.807400000000143,"max":9.807400000000143},"expansions":{"min":138,"median":199,"p95":3324,"max":3324}},{"group":"room-32-32-4","vehicles":4,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":1.2440000000001419,"median":1.7525000000000546,"p95":6.8663000000001375,"max":6.8663000000001375},"expansions":{"min":275,"median":336,"p95":3723,"max":3723}},{"group":"room-32-32-4","vehicles":8,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":2.8057000000003427,"median":3.6174000000000888,"p95":13.636299999999665,"max":13.636299999999665},"expansions":{"min":271,"median":553,"p95":4722,"max":4722}},{"group":"room-32-32-4","vehicles":8,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":9.211699999999837,"median":14.66549999999961,"p95":21.939699999999903,"max":21.939699999999903},"expansions":{"min":270,"median":287,"p95":542,"max":542}},{"group":"room-32-32-4","vehicles":8,"planner":"cbs","attempts":3,"feasible":1,"proven_infeasible":0,"budget_limited":2,"priority_failed":0,"certified":1,"elapsed_ms":{"min":4.637499999999818,"median":61.29970000000003,"p95":63.06320000000005,"max":63.06320000000005},"expansions":{"min":614,"median":20000,"p95":20000,"max":20000}},{"group":"room-32-32-4","vehicles":8,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":1,"elapsed_ms":{"min":8.08789999999999,"median":62.19869999999992,"p95":63.99499999999989,"max":63.99499999999989},"expansions":{"min":885,"median":20000,"p95":20000,"max":20000}},{"group":"room-32-32-4","vehicles":16,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":6.546600000000126,"median":7.321900000000369,"p95":19.42310000000043,"max":19.42310000000043},"expansions":{"min":833,"median":866,"p95":5007,"max":5007}},{"group":"room-32-32-4","vehicles":16,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":19.774599999999737,"median":32.71680000000015,"p95":41.39290000000028,"max":41.39290000000028},"expansions":{"min":477,"median":645,"p95":818,"max":818}},{"group":"room-32-32-4","vehicles":16,"planner":"cbs","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":75.11469999999963,"median":104.71900000000005,"p95":108.99179999999978,"max":108.99179999999978},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"room-32-32-4","vehicles":16,"planner":"hybrid","attempts":3,"feasible":2,"proven_infeasible":0,"budget_limited":1,"priority_failed":0,"certified":0,"elapsed_ms":{"min":90.39730000000009,"median":90.4695999999999,"p95":117.22620000000006,"max":117.22620000000006},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"room-32-32-4","vehicles":32,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":11.864000000000033,"median":29.497100000000046,"p95":44.52400000000034,"max":44.52400000000034},"expansions":{"min":2472,"median":9639,"p95":9688,"max":9688}},{"group":"room-32-32-4","vehicles":32,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":74.86079999999993,"median":75.24150000000009,"p95":99.54310000000032,"max":99.54310000000032},"expansions":{"min":1355,"median":1824,"p95":2106,"max":2106}},{"group":"room-32-32-4","vehicles":32,"planner":"cbs","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":98.74389999999994,"median":102.28700000000026,"p95":136.48800000000028,"max":136.48800000000028},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"room-32-32-4","vehicles":32,"planner":"hybrid","attempts":3,"feasible":1,"proven_infeasible":0,"budget_limited":2,"priority_failed":0,"certified":0,"elapsed_ms":{"min":92.70319999999992,"median":105.95070000000032,"p95":168.37469999999985,"max":168.37469999999985},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"priority","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":3.623899999999594,"median":4.593899999999849,"p95":4.699299999999312,"max":4.699299999999312},"expansions":{"min":316,"median":345,"p95":374,"max":374}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":12.545999999999367,"median":13.868500000000495,"p95":17.101599999999962,"max":17.101599999999962},"expansions":{"min":316,"median":345,"p95":374,"max":374}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"cbs","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":4.4854999999997744,"median":4.51969999999983,"p95":5.675999999999476,"max":5.675999999999476},"expansions":{"min":317,"median":346,"p95":375,"max":375}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"hybrid","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":3,"elapsed_ms":{"min":8.148199999999633,"median":9.231499999999869,"p95":9.332600000000639,"max":9.332600000000639},"expansions":{"min":633,"median":691,"p95":749,"max":749}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"priority","attempts":3,"feasible":2,"proven_infeasible":0,"budget_limited":1,"priority_failed":0,"certified":0,"elapsed_ms":{"min":5.495899999999892,"median":8.133100000000013,"p95":61.34810000000016,"max":61.34810000000016},"expansions":{"min":497,"median":646,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":22.498199999999997,"median":33.24489999999969,"p95":87.11369999999988,"max":87.11369999999988},"expansions":{"min":497,"median":646,"p95":3472,"max":3472}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"cbs","attempts":3,"feasible":2,"proven_infeasible":0,"budget_limited":1,"priority_failed":0,"certified":2,"elapsed_ms":{"min":8.660600000000159,"median":12.117599999999584,"p95":61.620200000000295,"max":61.620200000000295},"expansions":{"min":498,"median":647,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"hybrid","attempts":3,"feasible":2,"proven_infeasible":0,"budget_limited":1,"priority_failed":0,"certified":2,"elapsed_ms":{"min":13.659500000000662,"median":14.329600000000028,"p95":52.373499999999694,"max":52.373499999999694},"expansions":{"min":995,"median":1293,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"priority","attempts":3,"feasible":1,"proven_infeasible":0,"budget_limited":2,"priority_failed":0,"certified":0,"elapsed_ms":{"min":16.636599999999817,"median":69.07670000000053,"p95":70.99569999999949,"max":70.99569999999949},"expansions":{"min":1456,"median":20000,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":64.49579999999969,"median":95.73739999999998,"p95":129.7507000000005,"max":129.7507000000005},"expansions":{"min":1456,"median":2637,"p95":4872,"max":4872}},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"cbs","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":58.01839999999993,"median":70.94610000000011,"p95":84.14620000000014,"max":84.14620000000014},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"hybrid","attempts":3,"feasible":1,"proven_infeasible":0,"budget_limited":2,"priority_failed":0,"certified":0,"elapsed_ms":{"min":76.50650000000041,"median":83.3130000000001,"p95":92.99659999999949,"max":92.99659999999949},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"priority","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":71.27599999999984,"median":75.69689999999991,"p95":80.51190000000042,"max":80.51190000000042},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"interval","attempts":3,"feasible":3,"proven_infeasible":0,"budget_limited":0,"priority_failed":0,"certified":0,"elapsed_ms":{"min":188.6247999999996,"median":239.1190999999999,"p95":283.9303,"max":283.9303},"expansions":{"min":5960,"median":7587,"p95":7699,"max":7699}},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"cbs","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":75.81850000000031,"median":83.20679999999993,"p95":86.83429999999953,"max":86.83429999999953},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"hybrid","attempts":3,"feasible":0,"proven_infeasible":0,"budget_limited":3,"priority_failed":0,"certified":0,"elapsed_ms":{"min":76.48350000000028,"median":101.90079999999944,"p95":103.92109999999957,"max":103.92109999999957},"expansions":{"min":20000,"median":20000,"p95":20000,"max":20000}}],"comparisons":[{"group":"empty-16-16","vehicles":4,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":4,"planner":"cbs","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":4,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":8,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":8,"planner":"cbs","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":8,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":16,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":16,"planner":"cbs","reference":"priority","pairs":1,"candidate_only":0,"reference_only":2,"neither":0,"improved":1,"tied":0,"worsened":0,"cost_delta":{"min":-3,"median":-3,"p95":-3,"max":-3},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":16,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":1,"tied":2,"worsened":0,"cost_delta":{"min":-3,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":32,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":2,"worsened":1,"cost_delta":{"min":0,"median":0,"p95":2,"max":2},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"empty-16-16","vehicles":32,"planner":"cbs","reference":"priority","pairs":0,"candidate_only":0,"reference_only":3,"neither":0,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null},{"group":"empty-16-16","vehicles":32,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":4,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":4,"planner":"cbs","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":1,"tied":2,"worsened":0,"cost_delta":{"min":-3,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":4,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":1,"tied":2,"worsened":0,"cost_delta":{"min":-3,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":8,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":8,"planner":"cbs","reference":"priority","pairs":1,"candidate_only":0,"reference_only":2,"neither":0,"improved":0,"tied":1,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":8,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":16,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":16,"planner":"cbs","reference":"priority","pairs":0,"candidate_only":0,"reference_only":3,"neither":0,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null},{"group":"room-32-32-4","vehicles":16,"planner":"hybrid","reference":"priority","pairs":2,"candidate_only":0,"reference_only":1,"neither":0,"improved":0,"tied":2,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":32,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":2,"tied":1,"worsened":0,"cost_delta":{"min":-10,"median":-2,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"room-32-32-4","vehicles":32,"planner":"cbs","reference":"priority","pairs":0,"candidate_only":0,"reference_only":3,"neither":0,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null},{"group":"room-32-32-4","vehicles":32,"planner":"hybrid","reference":"priority","pairs":1,"candidate_only":0,"reference_only":2,"neither":0,"improved":0,"tied":1,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"interval","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"cbs","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":4,"planner":"hybrid","reference":"priority","pairs":3,"candidate_only":0,"reference_only":0,"neither":0,"improved":0,"tied":3,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"interval","reference":"priority","pairs":2,"candidate_only":1,"reference_only":0,"neither":0,"improved":0,"tied":2,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"cbs","reference":"priority","pairs":2,"candidate_only":0,"reference_only":0,"neither":1,"improved":0,"tied":2,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":8,"planner":"hybrid","reference":"priority","pairs":2,"candidate_only":0,"reference_only":0,"neither":1,"improved":0,"tied":2,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"interval","reference":"priority","pairs":1,"candidate_only":2,"reference_only":0,"neither":0,"improved":0,"tied":1,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"cbs","reference":"priority","pairs":0,"candidate_only":0,"reference_only":1,"neither":2,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null},{"group":"warehouse-10-20-10-2-1","vehicles":16,"planner":"hybrid","reference":"priority","pairs":1,"candidate_only":0,"reference_only":0,"neither":2,"improved":0,"tied":1,"worsened":0,"cost_delta":{"min":0,"median":0,"p95":0,"max":0},"makespan_delta":{"min":0,"median":0,"p95":0,"max":0}},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"interval","reference":"priority","pairs":0,"candidate_only":3,"reference_only":0,"neither":0,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"cbs","reference":"priority","pairs":0,"candidate_only":0,"reference_only":0,"neither":3,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null},{"group":"warehouse-10-20-10-2-1","vehicles":32,"planner":"hybrid","reference":"priority","pairs":0,"candidate_only":0,"reference_only":0,"neither":3,"improved":0,"tied":0,"worsened":0,"cost_delta":null,"makespan_delta":null}]}
+{
+  "version": 1,
+  "trials": [
+    {
+      "scenario": "empty-16-16-1-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 47,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 51,
+      "elapsed_ms": 16.89519999999999,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 47,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 51,
+      "elapsed_ms": 43.890799999999984,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 47,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 52,
+      "elapsed_ms": 3.061399999999992,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-1-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 47,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 103,
+      "elapsed_ms": 5.546899999999994,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-1-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 84,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 97,
+      "elapsed_ms": 16.798299999999983,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 84,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 434,
+      "elapsed_ms": 5.996099999999956,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-1-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 84,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 531,
+      "elapsed_ms": 12.954799999999977,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-1-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 84,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 97,
+      "elapsed_ms": 3.9803999999999746,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 152,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 617,
+      "elapsed_ms": 6.741700000000037,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-1-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 152,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 852,
+      "elapsed_ms": 12.590599999999995,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-1-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 155,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 235,
+      "elapsed_ms": 6.380899999999997,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 155,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 203,
+      "elapsed_ms": 17.951700000000017,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 344,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 190.38510000000002,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 344,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 1068,
+      "elapsed_ms": 8.167900000000031,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 344,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 601,
+      "elapsed_ms": 40.468099999999936,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-1-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 142.3551000000001,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 57,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 78,
+      "elapsed_ms": 0.8269000000000233,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 57,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 78,
+      "elapsed_ms": 4.448099999999954,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 57,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 311,
+      "elapsed_ms": 1.570600000000013,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-2-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 57,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 389,
+      "elapsed_ms": 2.5009999999999764,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-2-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 95,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 120,
+      "elapsed_ms": 9.152399999999943,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 95,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 353,
+      "elapsed_ms": 1.8999000000000024,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-2-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 95,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 473,
+      "elapsed_ms": 5.471599999999967,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-2-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 95,
+        "makespan": 17,
+        "status": "solved"
+      },
+      "expansions": 120,
+      "elapsed_ms": 1.5558000000000902,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 220.74720000000002,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 194,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 152.1341,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 194,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 261,
+      "elapsed_ms": 4.802400000000034,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 194,
+        "makespan": 20,
+        "status": "solved"
+      },
+      "expansions": 253,
+      "elapsed_ms": 16.740800000000036,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 408,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 149.42020000000002,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 408,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 1718,
+      "elapsed_ms": 6.688000000000102,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 408,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 908,
+      "elapsed_ms": 50.49510000000009,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-2-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 164.7068999999999,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 52,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 56,
+      "elapsed_ms": 0.5118000000002212,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 52,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 56,
+      "elapsed_ms": 2.1837000000000444,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 52,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 57,
+      "elapsed_ms": 0.24749999999994543,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-3-4",
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 52,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 113,
+      "elapsed_ms": 0.7588000000000648,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-3-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 111,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 119,
+      "elapsed_ms": 10.000600000000077,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 111,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 685,
+      "elapsed_ms": 5.589199999999892,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-3-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 111,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 804,
+      "elapsed_ms": 6.006099999999833,
+      "optimal": true
+    },
+    {
+      "scenario": "empty-16-16-3-8",
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 111,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 119,
+      "elapsed_ms": 1.7789999999999964,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 98.6117999999999,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 223,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 113.00739999999996,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 223,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 622,
+      "elapsed_ms": 2.838000000000193,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-16",
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 223,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 319,
+      "elapsed_ms": 15.941299999999956,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 443,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 181.519,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 443,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 1758,
+      "elapsed_ms": 15.137699999999995,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 445,
+        "makespan": 22,
+        "status": "solved"
+      },
+      "expansions": 832,
+      "elapsed_ms": 62.45069999999987,
+      "optimal": false
+    },
+    {
+      "scenario": "empty-16-16-3-32",
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 155.6085999999998,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 128,
+        "makespan": 41,
+        "status": "solved"
+      },
+      "expansions": 137,
+      "elapsed_ms": 1.7337999999999738,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 128,
+        "makespan": 41,
+        "status": "solved"
+      },
+      "expansions": 137,
+      "elapsed_ms": 9.173099999999977,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 128,
+        "makespan": 41,
+        "status": "solved"
+      },
+      "expansions": 199,
+      "elapsed_ms": 1.0314000000003034,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-1-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 128,
+        "makespan": 41,
+        "status": "solved"
+      },
+      "expansions": 336,
+      "elapsed_ms": 1.7525000000000546,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-1-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 258,
+        "makespan": 43,
+        "status": "solved"
+      },
+      "expansions": 270,
+      "elapsed_ms": 14.66549999999961,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 258,
+        "makespan": 43,
+        "status": "solved"
+      },
+      "expansions": 614,
+      "elapsed_ms": 4.637499999999818,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-1-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 258,
+        "makespan": 43,
+        "status": "solved"
+      },
+      "expansions": 885,
+      "elapsed_ms": 8.08789999999999,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-1-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 258,
+        "makespan": 43,
+        "status": "solved"
+      },
+      "expansions": 271,
+      "elapsed_ms": 3.6174000000000888,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 108.99179999999978,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 500,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 117.22620000000006,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 500,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 866,
+      "elapsed_ms": 7.321900000000369,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 500,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 645,
+      "elapsed_ms": 32.71680000000015,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 901,
+        "makespan": 50,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 105.95070000000032,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 901,
+        "makespan": 50,
+        "status": "solved"
+      },
+      "expansions": 2472,
+      "elapsed_ms": 11.864000000000033,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 899,
+        "makespan": 50,
+        "status": "solved"
+      },
+      "expansions": 1355,
+      "elapsed_ms": 74.86079999999993,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-1-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 98.74389999999994,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 133,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 137,
+      "elapsed_ms": 0.8155000000001564,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 133,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 137,
+      "elapsed_ms": 3.6588000000001557,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 133,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 138,
+      "elapsed_ms": 0.5169000000000779,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-2-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 133,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 275,
+      "elapsed_ms": 1.2440000000001419,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-2-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 259,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 542,
+      "elapsed_ms": 21.939699999999903,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 61.29970000000003,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 259,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 62.19869999999992,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 259,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 4722,
+      "elapsed_ms": 13.636299999999665,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 104.71900000000005,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 90.4695999999999,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 495,
+        "makespan": 53,
+        "status": "solved"
+      },
+      "expansions": 5007,
+      "elapsed_ms": 19.42310000000043,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 495,
+        "makespan": 53,
+        "status": "solved"
+      },
+      "expansions": 818,
+      "elapsed_ms": 41.39290000000028,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 92.70319999999992,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 1032,
+        "makespan": 53,
+        "status": "solved"
+      },
+      "expansions": 9639,
+      "elapsed_ms": 29.497100000000046,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 1032,
+        "makespan": 53,
+        "status": "solved"
+      },
+      "expansions": 2106,
+      "elapsed_ms": 99.54310000000032,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-2-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 102.28700000000026,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 107,
+        "makespan": 34,
+        "status": "solved"
+      },
+      "expansions": 399,
+      "elapsed_ms": 1.6756999999997788,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 107,
+        "makespan": 34,
+        "status": "solved"
+      },
+      "expansions": 163,
+      "elapsed_ms": 6.564100000000053,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 104,
+        "makespan": 34,
+        "status": "solved"
+      },
+      "expansions": 3324,
+      "elapsed_ms": 9.807400000000143,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-3-4",
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 104,
+        "makespan": 34,
+        "status": "solved"
+      },
+      "expansions": 3723,
+      "elapsed_ms": 6.8663000000001375,
+      "optimal": true
+    },
+    {
+      "scenario": "room-32-32-4-3-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 209,
+        "makespan": 38,
+        "status": "solved"
+      },
+      "expansions": 287,
+      "elapsed_ms": 9.211699999999837,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 63.06320000000005,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 209,
+        "makespan": 38,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 63.99499999999989,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-8",
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 209,
+        "makespan": 38,
+        "status": "solved"
+      },
+      "expansions": 553,
+      "elapsed_ms": 2.8057000000003427,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 75.11469999999963,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 372,
+        "makespan": 38,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 90.39730000000009,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 372,
+        "makespan": 38,
+        "status": "solved"
+      },
+      "expansions": 833,
+      "elapsed_ms": 6.546600000000126,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-16",
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 372,
+        "makespan": 38,
+        "status": "solved"
+      },
+      "expansions": 477,
+      "elapsed_ms": 19.774599999999737,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 168.37469999999985,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 822,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 9688,
+      "elapsed_ms": 44.52400000000034,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 812,
+        "makespan": 48,
+        "status": "solved"
+      },
+      "expansions": 1824,
+      "elapsed_ms": 75.24150000000009,
+      "optimal": false
+    },
+    {
+      "scenario": "room-32-32-4-3-32",
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 136.48800000000028,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 341,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 345,
+      "elapsed_ms": 4.699299999999312,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 341,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 345,
+      "elapsed_ms": 17.101599999999962,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 341,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 346,
+      "elapsed_ms": 4.51969999999983,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 341,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 691,
+      "elapsed_ms": 8.148199999999633,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 489,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 497,
+      "elapsed_ms": 33.24489999999969,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 489,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 498,
+      "elapsed_ms": 12.117599999999584,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 489,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 995,
+      "elapsed_ms": 14.329600000000028,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 489,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 497,
+      "elapsed_ms": 8.133100000000013,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 70.94610000000011,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 83.3130000000001,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 69.07670000000053,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 1172,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 2637,
+      "elapsed_ms": 95.73739999999998,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 76.48350000000028,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 80.51190000000042,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 2614,
+        "makespan": 174,
+        "status": "solved"
+      },
+      "expansions": 5960,
+      "elapsed_ms": 188.6247999999996,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-1-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 83.20679999999993,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 370,
+        "makespan": 150,
+        "status": "solved"
+      },
+      "expansions": 374,
+      "elapsed_ms": 3.623899999999594,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 370,
+        "makespan": 150,
+        "status": "solved"
+      },
+      "expansions": 374,
+      "elapsed_ms": 13.868500000000495,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 370,
+        "makespan": 150,
+        "status": "solved"
+      },
+      "expansions": 375,
+      "elapsed_ms": 4.4854999999997744,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 370,
+        "makespan": 150,
+        "status": "solved"
+      },
+      "expansions": 749,
+      "elapsed_ms": 9.231499999999869,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 638,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 646,
+      "elapsed_ms": 22.498199999999997,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 638,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 647,
+      "elapsed_ms": 8.660600000000159,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 638,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 1293,
+      "elapsed_ms": 13.659500000000662,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 638,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 646,
+      "elapsed_ms": 5.495899999999892,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 58.01839999999993,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 1332,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 92.99659999999949,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 1332,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 1456,
+      "elapsed_ms": 16.636599999999817,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 1332,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 1456,
+      "elapsed_ms": 64.49579999999969,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 101.90079999999944,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 71.27599999999984,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 2858,
+        "makespan": 177,
+        "status": "solved"
+      },
+      "expansions": 7587,
+      "elapsed_ms": 239.1190999999999,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-2-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 86.83429999999953,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "priority",
+      "outcome": {
+        "sum_of_costs": 312,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 316,
+      "elapsed_ms": 4.593899999999849,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 312,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 316,
+      "elapsed_ms": 12.545999999999367,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "cbs",
+      "outcome": {
+        "sum_of_costs": 312,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 317,
+      "elapsed_ms": 5.675999999999476,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-4",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "outcome": {
+        "sum_of_costs": 312,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 633,
+      "elapsed_ms": 9.332600000000639,
+      "optimal": true
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 552,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 3472,
+      "elapsed_ms": 87.11369999999988,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 61.620200000000295,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 52.373499999999694,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-8",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "priority",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 61.34810000000016,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 84.14620000000014,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 76.50650000000041,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "priority",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 70.99569999999949,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-16",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 1236,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 4872,
+      "elapsed_ms": 129.7507000000005,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 103.92109999999957,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "priority",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 75.69689999999991,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "interval",
+      "outcome": {
+        "sum_of_costs": 2681,
+        "makespan": 167,
+        "status": "solved"
+      },
+      "expansions": 7699,
+      "elapsed_ms": 283.9303,
+      "optimal": false
+    },
+    {
+      "scenario": "warehouse-10-20-10-2-1-3-32",
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "cbs",
+      "outcome": {
+        "status": "budget_exceeded"
+      },
+      "expansions": 20000,
+      "elapsed_ms": 75.81850000000031,
+      "optimal": false
+    }
+  ],
+  "summaries": [
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 0.5118000000002212,
+        "median": 0.8269000000000233,
+        "p95": 16.89519999999999,
+        "max": 16.89519999999999
+      },
+      "expansions": {
+        "min": 51,
+        "median": 56,
+        "p95": 78,
+        "max": 78
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 2.1837000000000444,
+        "median": 4.448099999999954,
+        "p95": 43.890799999999984,
+        "max": 43.890799999999984
+      },
+      "expansions": {
+        "min": 51,
+        "median": 56,
+        "p95": 78,
+        "max": 78
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 0.24749999999994543,
+        "median": 1.570600000000013,
+        "p95": 3.061399999999992,
+        "max": 3.061399999999992
+      },
+      "expansions": {
+        "min": 52,
+        "median": 57,
+        "p95": 311,
+        "max": 311
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 0.7588000000000648,
+        "median": 2.5009999999999764,
+        "p95": 5.546899999999994,
+        "max": 5.546899999999994
+      },
+      "expansions": {
+        "min": 103,
+        "median": 113,
+        "p95": 389,
+        "max": 389
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 1.5558000000000902,
+        "median": 1.7789999999999964,
+        "p95": 3.9803999999999746,
+        "max": 3.9803999999999746
+      },
+      "expansions": {
+        "min": 97,
+        "median": 119,
+        "p95": 120,
+        "max": 120
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 9.152399999999943,
+        "median": 10.000600000000077,
+        "p95": 16.798299999999983,
+        "max": 16.798299999999983
+      },
+      "expansions": {
+        "min": 97,
+        "median": 119,
+        "p95": 120,
+        "max": 120
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 1.8999000000000024,
+        "median": 5.589199999999892,
+        "p95": 5.996099999999956,
+        "max": 5.996099999999956
+      },
+      "expansions": {
+        "min": 353,
+        "median": 434,
+        "p95": 685,
+        "max": 685
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 5.471599999999967,
+        "median": 6.006099999999833,
+        "p95": 12.954799999999977,
+        "max": 12.954799999999977
+      },
+      "expansions": {
+        "min": 473,
+        "median": 531,
+        "p95": 804,
+        "max": 804
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 2.838000000000193,
+        "median": 4.802400000000034,
+        "p95": 6.380899999999997,
+        "max": 6.380899999999997
+      },
+      "expansions": {
+        "min": 235,
+        "median": 261,
+        "p95": 622,
+        "max": 622
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 15.941299999999956,
+        "median": 16.740800000000036,
+        "p95": 17.951700000000017,
+        "max": 17.951700000000017
+      },
+      "expansions": {
+        "min": 203,
+        "median": 253,
+        "p95": 319,
+        "max": 319
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 1,
+      "proven_infeasible": 0,
+      "budget_limited": 2,
+      "priority_failed": 0,
+      "certified": 1,
+      "elapsed_ms": {
+        "min": 6.741700000000037,
+        "median": 98.6117999999999,
+        "p95": 220.74720000000002,
+        "max": 220.74720000000002
+      },
+      "expansions": {
+        "min": 617,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 1,
+      "elapsed_ms": {
+        "min": 12.590599999999995,
+        "median": 113.00739999999996,
+        "p95": 152.1341,
+        "max": 152.1341
+      },
+      "expansions": {
+        "min": 852,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 6.688000000000102,
+        "median": 8.167900000000031,
+        "p95": 15.137699999999995,
+        "max": 15.137699999999995
+      },
+      "expansions": {
+        "min": 1068,
+        "median": 1718,
+        "p95": 1758,
+        "max": 1758
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 40.468099999999936,
+        "median": 50.49510000000009,
+        "p95": 62.45069999999987,
+        "max": 62.45069999999987
+      },
+      "expansions": {
+        "min": 601,
+        "median": 832,
+        "p95": 908,
+        "max": 908
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 142.3551000000001,
+        "median": 155.6085999999998,
+        "p95": 164.7068999999999,
+        "max": 164.7068999999999
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 149.42020000000002,
+        "median": 181.519,
+        "p95": 190.38510000000002,
+        "max": 190.38510000000002
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 0.8155000000001564,
+        "median": 1.6756999999997788,
+        "p95": 1.7337999999999738,
+        "max": 1.7337999999999738
+      },
+      "expansions": {
+        "min": 137,
+        "median": 137,
+        "p95": 399,
+        "max": 399
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 3.6588000000001557,
+        "median": 6.564100000000053,
+        "p95": 9.173099999999977,
+        "max": 9.173099999999977
+      },
+      "expansions": {
+        "min": 137,
+        "median": 137,
+        "p95": 163,
+        "max": 163
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 0.5169000000000779,
+        "median": 1.0314000000003034,
+        "p95": 9.807400000000143,
+        "max": 9.807400000000143
+      },
+      "expansions": {
+        "min": 138,
+        "median": 199,
+        "p95": 3324,
+        "max": 3324
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 1.2440000000001419,
+        "median": 1.7525000000000546,
+        "p95": 6.8663000000001375,
+        "max": 6.8663000000001375
+      },
+      "expansions": {
+        "min": 275,
+        "median": 336,
+        "p95": 3723,
+        "max": 3723
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 2.8057000000003427,
+        "median": 3.6174000000000888,
+        "p95": 13.636299999999665,
+        "max": 13.636299999999665
+      },
+      "expansions": {
+        "min": 271,
+        "median": 553,
+        "p95": 4722,
+        "max": 4722
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 9.211699999999837,
+        "median": 14.66549999999961,
+        "p95": 21.939699999999903,
+        "max": 21.939699999999903
+      },
+      "expansions": {
+        "min": 270,
+        "median": 287,
+        "p95": 542,
+        "max": 542
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 1,
+      "proven_infeasible": 0,
+      "budget_limited": 2,
+      "priority_failed": 0,
+      "certified": 1,
+      "elapsed_ms": {
+        "min": 4.637499999999818,
+        "median": 61.29970000000003,
+        "p95": 63.06320000000005,
+        "max": 63.06320000000005
+      },
+      "expansions": {
+        "min": 614,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 1,
+      "elapsed_ms": {
+        "min": 8.08789999999999,
+        "median": 62.19869999999992,
+        "p95": 63.99499999999989,
+        "max": 63.99499999999989
+      },
+      "expansions": {
+        "min": 885,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 6.546600000000126,
+        "median": 7.321900000000369,
+        "p95": 19.42310000000043,
+        "max": 19.42310000000043
+      },
+      "expansions": {
+        "min": 833,
+        "median": 866,
+        "p95": 5007,
+        "max": 5007
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 19.774599999999737,
+        "median": 32.71680000000015,
+        "p95": 41.39290000000028,
+        "max": 41.39290000000028
+      },
+      "expansions": {
+        "min": 477,
+        "median": 645,
+        "p95": 818,
+        "max": 818
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 75.11469999999963,
+        "median": 104.71900000000005,
+        "p95": 108.99179999999978,
+        "max": 108.99179999999978
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 2,
+      "proven_infeasible": 0,
+      "budget_limited": 1,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 90.39730000000009,
+        "median": 90.4695999999999,
+        "p95": 117.22620000000006,
+        "max": 117.22620000000006
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 11.864000000000033,
+        "median": 29.497100000000046,
+        "p95": 44.52400000000034,
+        "max": 44.52400000000034
+      },
+      "expansions": {
+        "min": 2472,
+        "median": 9639,
+        "p95": 9688,
+        "max": 9688
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 74.86079999999993,
+        "median": 75.24150000000009,
+        "p95": 99.54310000000032,
+        "max": 99.54310000000032
+      },
+      "expansions": {
+        "min": 1355,
+        "median": 1824,
+        "p95": 2106,
+        "max": 2106
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 98.74389999999994,
+        "median": 102.28700000000026,
+        "p95": 136.48800000000028,
+        "max": 136.48800000000028
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 1,
+      "proven_infeasible": 0,
+      "budget_limited": 2,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 92.70319999999992,
+        "median": 105.95070000000032,
+        "p95": 168.37469999999985,
+        "max": 168.37469999999985
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 3.623899999999594,
+        "median": 4.593899999999849,
+        "p95": 4.699299999999312,
+        "max": 4.699299999999312
+      },
+      "expansions": {
+        "min": 316,
+        "median": 345,
+        "p95": 374,
+        "max": 374
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 12.545999999999367,
+        "median": 13.868500000000495,
+        "p95": 17.101599999999962,
+        "max": 17.101599999999962
+      },
+      "expansions": {
+        "min": 316,
+        "median": 345,
+        "p95": 374,
+        "max": 374
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 4.4854999999997744,
+        "median": 4.51969999999983,
+        "p95": 5.675999999999476,
+        "max": 5.675999999999476
+      },
+      "expansions": {
+        "min": 317,
+        "median": 346,
+        "p95": 375,
+        "max": 375
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 3,
+      "elapsed_ms": {
+        "min": 8.148199999999633,
+        "median": 9.231499999999869,
+        "p95": 9.332600000000639,
+        "max": 9.332600000000639
+      },
+      "expansions": {
+        "min": 633,
+        "median": 691,
+        "p95": 749,
+        "max": 749
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 2,
+      "proven_infeasible": 0,
+      "budget_limited": 1,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 5.495899999999892,
+        "median": 8.133100000000013,
+        "p95": 61.34810000000016,
+        "max": 61.34810000000016
+      },
+      "expansions": {
+        "min": 497,
+        "median": 646,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 22.498199999999997,
+        "median": 33.24489999999969,
+        "p95": 87.11369999999988,
+        "max": 87.11369999999988
+      },
+      "expansions": {
+        "min": 497,
+        "median": 646,
+        "p95": 3472,
+        "max": 3472
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 2,
+      "proven_infeasible": 0,
+      "budget_limited": 1,
+      "priority_failed": 0,
+      "certified": 2,
+      "elapsed_ms": {
+        "min": 8.660600000000159,
+        "median": 12.117599999999584,
+        "p95": 61.620200000000295,
+        "max": 61.620200000000295
+      },
+      "expansions": {
+        "min": 498,
+        "median": 647,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 2,
+      "proven_infeasible": 0,
+      "budget_limited": 1,
+      "priority_failed": 0,
+      "certified": 2,
+      "elapsed_ms": {
+        "min": 13.659500000000662,
+        "median": 14.329600000000028,
+        "p95": 52.373499999999694,
+        "max": 52.373499999999694
+      },
+      "expansions": {
+        "min": 995,
+        "median": 1293,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 1,
+      "proven_infeasible": 0,
+      "budget_limited": 2,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 16.636599999999817,
+        "median": 69.07670000000053,
+        "p95": 70.99569999999949,
+        "max": 70.99569999999949
+      },
+      "expansions": {
+        "min": 1456,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 64.49579999999969,
+        "median": 95.73739999999998,
+        "p95": 129.7507000000005,
+        "max": 129.7507000000005
+      },
+      "expansions": {
+        "min": 1456,
+        "median": 2637,
+        "p95": 4872,
+        "max": 4872
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 58.01839999999993,
+        "median": 70.94610000000011,
+        "p95": 84.14620000000014,
+        "max": 84.14620000000014
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 1,
+      "proven_infeasible": 0,
+      "budget_limited": 2,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 76.50650000000041,
+        "median": 83.3130000000001,
+        "p95": 92.99659999999949,
+        "max": 92.99659999999949
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "priority",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 71.27599999999984,
+        "median": 75.69689999999991,
+        "p95": 80.51190000000042,
+        "max": 80.51190000000042
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "interval",
+      "attempts": 3,
+      "feasible": 3,
+      "proven_infeasible": 0,
+      "budget_limited": 0,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 188.6247999999996,
+        "median": 239.1190999999999,
+        "p95": 283.9303,
+        "max": 283.9303
+      },
+      "expansions": {
+        "min": 5960,
+        "median": 7587,
+        "p95": 7699,
+        "max": 7699
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "cbs",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 75.81850000000031,
+        "median": 83.20679999999993,
+        "p95": 86.83429999999953,
+        "max": 86.83429999999953
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "attempts": 3,
+      "feasible": 0,
+      "proven_infeasible": 0,
+      "budget_limited": 3,
+      "priority_failed": 0,
+      "certified": 0,
+      "elapsed_ms": {
+        "min": 76.48350000000028,
+        "median": 101.90079999999944,
+        "p95": 103.92109999999957,
+        "max": 103.92109999999957
+      },
+      "expansions": {
+        "min": 20000,
+        "median": 20000,
+        "p95": 20000,
+        "max": 20000
+      }
+    }
+  ],
+  "comparisons": [
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 1,
+      "candidate_only": 0,
+      "reference_only": 2,
+      "neither": 0,
+      "improved": 1,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": {
+        "min": -3,
+        "median": -3,
+        "p95": -3,
+        "max": -3
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 1,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": -3,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 2,
+      "worsened": 1,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 2,
+        "max": 2
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 0,
+      "reference_only": 3,
+      "neither": 0,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    },
+    {
+      "group": "empty-16-16",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 1,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": -3,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 1,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": -3,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 1,
+      "candidate_only": 0,
+      "reference_only": 2,
+      "neither": 0,
+      "improved": 0,
+      "tied": 1,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 0,
+      "reference_only": 3,
+      "neither": 0,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 2,
+      "candidate_only": 0,
+      "reference_only": 1,
+      "neither": 0,
+      "improved": 0,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 2,
+      "tied": 1,
+      "worsened": 0,
+      "cost_delta": {
+        "min": -10,
+        "median": -2,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 0,
+      "reference_only": 3,
+      "neither": 0,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    },
+    {
+      "group": "room-32-32-4",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 1,
+      "candidate_only": 0,
+      "reference_only": 2,
+      "neither": 0,
+      "improved": 0,
+      "tied": 1,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 4,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 3,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 3,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 2,
+      "candidate_only": 1,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 2,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 1,
+      "improved": 0,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 8,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 2,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 1,
+      "improved": 0,
+      "tied": 2,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 1,
+      "candidate_only": 2,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 1,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 0,
+      "reference_only": 1,
+      "neither": 2,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 16,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 1,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 2,
+      "improved": 0,
+      "tied": 1,
+      "worsened": 0,
+      "cost_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      },
+      "makespan_delta": {
+        "min": 0,
+        "median": 0,
+        "p95": 0,
+        "max": 0
+      }
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "interval",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 3,
+      "reference_only": 0,
+      "neither": 0,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "cbs",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 3,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    },
+    {
+      "group": "warehouse-10-20-10-2-1",
+      "vehicles": 32,
+      "planner": "hybrid",
+      "reference": "priority",
+      "pairs": 0,
+      "candidate_only": 0,
+      "reference_only": 0,
+      "neither": 3,
+      "improved": 0,
+      "tied": 0,
+      "worsened": 0,
+      "cost_delta": null,
+      "makespan_delta": null
+    }
+  ]
+}

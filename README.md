@@ -1,6 +1,6 @@
 # MoonFleetPlan
 
-MoonBit 双模式多车路径规划与轨迹验算库。支持四邻接栅格、原地等待、临时封闭以及终点持续占用。输入地图与车辆任务，输出可验证和回放的逐步路线。
+MoonBit 多车路径规划、调度和轨迹验算库。支持四邻接栅格、原地等待、临时封闭以及终点持续占用。输入地图与车辆任务，输出可验证和回放的逐步路线。
 
 ## 启动
 
@@ -40,6 +40,8 @@ node _build/js/debug/build/cmd/main/main.js impact examples/passing.json example
 
 CBS 以总到达时间为目标，使用时空 A* 重算发生冲突的单车路线。预算不足会报告 `budget_exceeded`。预约表模式受车辆顺序影响，`priority_failed` 表示当前顺序无法完成规划。混合模式先尝试保留可执行的预约表路线，再用剩余预算尝试 CBS。混合结果包含时域内的最优性标记。
 
+分派、波次、修复及观测示例见 [调度与验算指南](docs/operations.md)。
+
 ## 对照实验
 
 将 Moving AI 的地图包与随机场景包分别解压到 `bench-data/maps` 和 `bench-data/scenes`，执行：
@@ -49,6 +51,8 @@ python -B examples/benchmark.py bench-data
 ```
 
 默认选择三张地图、三个随机场景和四档车辆规模。结果和运行条件见 [公开基准报告](docs/benchmark.md)。公开基准里的地图为模拟环境。
+
+安全区间预约表和混合模式的 144 次对照见 [四种规划器验证](docs/validation.md)。
 
 ## 参考
 
