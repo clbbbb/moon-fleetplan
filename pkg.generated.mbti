@@ -21,6 +21,8 @@ pub fn repair_routes(Problem, Array[Array[Int32]], Int32, Array[Closure], Int32)
 
 pub fn replay_json(Problem, Array[Array[Int32]]) -> @json.Json raise InputError
 
+pub fn run_waves(WaveProgram, AssignmentObjective, Int32) -> WaveReport raise InputError
+
 pub fn solve_cbs(Problem, Int32) -> SolveResult
 
 pub fn solve_hybrid(Problem, Int32) -> HybridResult
@@ -105,6 +107,7 @@ pub(all) struct DispatchResult {
   assigned : Array[AssignedJob]
   min_total : Int32?
   max_distance : Int32?
+  expansions : Int32
   routes : SolveResult?
   scenario : Problem?
 }
@@ -146,6 +149,14 @@ pub struct Problem {
 pub fn Problem::from_json(@json.Json) -> Self raise InputError
 pub fn Problem::json(Self) -> @json.Json
 pub fn Problem::new(Array[String], Array[Agent], Array[Closure], Int32) -> Self raise InputError
+
+#derive(@debug.Debug)
+pub(all) enum ProgramStatus {
+  Complete
+  AssignmentUnavailable(String)
+  RouteUnavailable(String)
+  WorkBudgetExhausted(String)
+}
 
 pub(all) struct RepairReport {
   from_tick : Int32
@@ -198,6 +209,38 @@ pub(all) enum Verification {
   Violation(Issue)
 }
 pub fn Verification::json(Self) -> @json.Json
+
+pub(all) struct Wave {
+  id : String
+  end : Int32
+  jobs : Array[Destination]
+}
+
+pub(all) struct WaveExecution {
+  id : String
+  starts_at : Int32
+  ends_at : Int32
+  assignment : DispatchResult
+  completed_at : Int32?
+}
+
+pub(all) struct WaveProgram {
+  rows : Array[String]
+  vehicles : Array[Vehicle]
+  closures : Array[Closure]
+  waves : Array[Wave]
+}
+pub fn WaveProgram::from_json(@json.Json) -> Self raise InputError
+
+pub(all) struct WaveReport {
+  status : ProgramStatus
+  executions : Array[WaveExecution]
+  completed_waves : Int32
+  expenses : Int32
+  timeline : Array[Array[Int32]]
+  final_time : Int32
+}
+pub fn WaveReport::json(Self) -> @json.Json
 
 // Type aliases
 

@@ -44,6 +44,7 @@ pub(all) struct DispatchResult {
   assigned : Array[AssignedJob]
   min_total : Int32?
   max_distance : Int32?
+  expansions : Int32
   routes : SolveResult?
   scenario : Problem?
 }
@@ -219,6 +220,7 @@ pub fn dispatch(
       assigned: [],
       min_total: None,
       max_distance: None,
+      expansions: 0,
       routes: None,
       scenario: None,
     }
@@ -248,6 +250,8 @@ pub fn dispatch(
     assigned,
     min_total: Some(min_total),
     max_distance: Some(max_distance),
+    expansions: expansion_count(solution.priority) +
+    expansion_count(solution.cbs),
     routes: Some(solution.selected),
     scenario: Some(scenario),
   }
@@ -312,6 +316,7 @@ pub fn DispatchResult::json(self : DispatchResult) -> Json {
   Json::object(
     Map([
       ("version", number(1)),
+      ("expansions", number(self.expansions)),
       ("assigned", Json::array(assigned)),
       ("static_total_distance", optional_tick(self.min_total)),
       ("static_worst_distance", optional_tick(self.max_distance)),

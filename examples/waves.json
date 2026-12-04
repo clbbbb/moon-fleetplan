@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "rows": [".....", "....."],
+  "vehicles": [{"id": "A", "start": 0}, {"id": "B", "start": 4}],
+  "closures": [{"cell": 2, "start": 2, "end": 4}],
+  "waves": [
+    {"id": "dropoff", "end": 4, "jobs": [{"id": "east", "cell": 9}, {"id": "west", "cell": 5}]},
+    {"id": "return", "end": 9, "jobs": [{"id": "garage-a", "cell": 0, "eligible": ["A"]}, {"id": "garage-b", "cell": 4, "eligible": ["B"]}]}
+  ]
+}
