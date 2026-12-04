@@ -7,6 +7,8 @@ import {
 }
 
 // Values
+pub fn analyze_traffic(Problem, Array[Array[Int32]]) -> TrafficReport raise InputError
+
 pub fn closures_from_json(@json.Json) -> Array[Closure] raise InputError
 
 pub fn compare_closure_impact(Problem, Array[Closure], Int32) -> ClosureImpact raise InputError
@@ -74,6 +76,18 @@ pub(all) enum AssignmentObjective {
   MinimumWorstDistance
 }
 
+#derive(@debug.Debug)
+pub(all) struct CellLoad {
+  cell : Int32
+  visits : Int32
+  active_ticks : Int32
+  wait_ticks : Int32
+  parked_ticks : Int32
+  distinct_vehicles : Int32
+  first_tick : Int32
+  last_tick : Int32
+}
+
 pub(all) struct Closure {
   cell : Int32
   start : Int32
@@ -114,6 +128,16 @@ pub(all) struct DispatchResult {
   scenario : Problem?
 }
 pub fn DispatchResult::json(Self) -> @json.Json
+
+#derive(@debug.Debug)
+pub(all) struct EdgeLoad {
+  first : Int32
+  second : Int32
+  forward : Int32
+  reverse : Int32
+  direction_changes : Int32
+  shortest_gap : Int32?
+}
 
 #derive(@debug.Debug)
 pub(all) struct HybridResult {
@@ -199,10 +223,44 @@ pub(all) enum SolveResult {
 }
 pub fn SolveResult::json(Self) -> @json.Json
 
+#derive(@debug.Debug)
+pub(all) struct TickLoad {
+  tick : Int32
+  moving : Int32
+  waiting : Int32
+  parked : Int32
+  arrivals : Int32
+}
+
+pub(all) struct TrafficReport {
+  metrics : Metrics
+  vehicles : Array[VehicleLoad]
+  hotspots : Array[CellLoad]
+  edges : Array[EdgeLoad]
+  ticks : Array[TickLoad]
+  total_wait : Int32
+  total_movement : Int32
+  peak_waiting : Int32
+  peak_wait_tick : Int32
+}
+pub fn TrafficReport::json(Self) -> @json.Json
+
 #derive(Eq, @debug.Debug)
 pub(all) struct Vehicle {
   id : String
   start : Int32
+}
+
+#derive(@debug.Debug)
+pub(all) struct VehicleLoad {
+  id : String
+  arrival : Int32
+  moves : Int32
+  waits : Int32
+  turns : Int32
+  baseline_distance : Int32
+  extra_moves : Int32
+  longest_wait : Int32
 }
 
 #derive(Eq, @debug.Debug)
