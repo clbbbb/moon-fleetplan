@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MoonFleetPlan 路线回放</title>
+<link rel="stylesheet" href="style.css">
+<script defer src="replay.js"></script>
+</head>
+<body>
+<header><h1>MoonFleetPlan</h1><p>多车路线回放</p></header>
+<main>
+<section class="controls" aria-label="回放控制">
+<label>导入回放 JSON <input id="file" type="file" accept=".json,application/json"></label>
+<button id="sample" type="button">载入会车示例</button>
+<button id="play" type="button" disabled>播放</button>
+<label>进度 <input id="time" type="range" min="0" value="0" disabled></label>
+<output id="tick" for="time"></output>
+</section>
+<p id="status" role="status"></p>
+<canvas id="map" aria-label="车辆地图"></canvas>
+<table><thead><tr><th>车辆</th><th>位置</th><th>状态</th></tr></thead><tbody id="vehicles"></tbody></table>
+</main>
+</body></html>
