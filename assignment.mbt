@@ -267,27 +267,8 @@ pub fn Dispatch::from_json(value : Json) -> Dispatch raise InputError {
   for row in array_field(field(root, "rows")) {
     rows.push(text_field(row))
   }
-  let vehicles = []
-  for raw in array_field(field(root, "vehicles")) {
-    let item = object_field(raw)
-    vehicles.push({
-      id: text_field(field(item, "id")),
-      start: int_field(field(item, "start")),
-    })
-  }
-  let jobs = []
-  for raw in array_field(field(root, "jobs")) {
-    let item = object_field(raw)
-    let eligible = []
-    for id in array_field(item.get("eligible").unwrap_or(Json::array([]))) {
-      eligible.push(text_field(id))
-    }
-    jobs.push({
-      id: text_field(field(item, "id")),
-      cell: int_field(field(item, "cell")),
-      eligible,
-    })
-  }
+  let vehicles = parse_vehicle_list(field(root, "vehicles"))
+  let jobs = parse_job_list(field(root, "jobs"))
   let closures = closures_from_json(
     root.get("closures").unwrap_or(Json::array([])),
   )

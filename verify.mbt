@@ -56,16 +56,6 @@ pub fn verify(problem : Problem, paths : Array[Array[Int32]]) -> Verification {
       })
     }
     let finish = path.length() - 1
-    if path[0] != problem.agents[i].start ||
-      path[finish] != problem.agents[i].goal {
-      return Violation({
-        kind: "wrong_endpoint",
-        tick: finish,
-        agent: i,
-        other: -1,
-        cell: path[finish],
-      })
-    }
     sum_of_costs += finish
     makespan = @cmp.maximum(makespan, finish)
   }
@@ -75,11 +65,25 @@ pub fn verify(problem : Problem, paths : Array[Array[Int32]]) -> Verification {
   for closure in problem.closures {
     final_tick = @cmp.maximum(final_tick, closure.end)
   }
+  let occupied : Map[Int32, Int32] = Map([])
+  let edges : Map[(Int32, Int32), Int32] = Map([])
   for tick in 0..<=final_tick {
-    let occupied : Map[Int32, Int32] = Map([])
-    let edges : Map[(Int32, Int32), Int32] = Map([])
+    occupied.clear()
+    edges.clear()
     for i in 0..<paths.length() {
-      let cell = location(paths[i], tick)
+      let path = paths[i]
+      let cell = location(path, tick)
+      let agent = problem.agents[i]
+      if (tick == 0 && cell != agent.start) ||
+        (tick == path.length() - 1 && cell != agent.goal) {
+        return Violation({
+          kind: "wrong_endpoint",
+          tick,
+          agent: i,
+          other: -1,
+          cell,
+        })
+      }
       if !problem.open_at(cell, tick) {
         return Violation({ kind: "blocked", tick, agent: i, other: -1, cell, })
       }
