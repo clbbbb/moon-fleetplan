@@ -19,6 +19,8 @@ pub fn dispatch(Dispatch, AssignmentObjective, Int32) -> DispatchResult raise In
 
 pub fn import_movingai(String, String, Int32, Int32, map_name? : String) -> Problem raise InputError
 
+pub fn monitor_execution(Problem, Array[Array[Int32]], Array[ObservationFrame], Int32, Int32, Int32) -> MonitorReport raise InputError
+
 pub fn paths_from_json(@json.Json) -> Array[Array[Int32]] raise InputError
 
 pub fn repair_routes(Problem, Array[Array[Int32]], Int32, Array[Closure], Int32) -> RepairReport raise InputError
@@ -191,6 +193,32 @@ pub(all) struct Metrics {
   makespan : Int32
 }
 
+#derive(Eq, @debug.Debug)
+pub(all) struct MonitorAgent {
+  vehicle : String
+  valid_reports : Int32
+  missing_reports : Int32
+  invalid_reports : Int32
+  schedule_deviations : Int32
+  checked_transitions : Int32
+  illegal_transitions : Int32
+  first_deviation : Int32?
+  last_seen : Int32?
+}
+
+pub(all) struct MonitorReport {
+  first_tick : Int32
+  last_tick : Int32
+  frames_received : Int32
+  missing_frames : Int32
+  collisions : Int32
+  swaps : Int32
+  trails : Array[MonitorAgent]
+  issues : Array[ObservationIssue]
+  issue_count : Int32
+}
+pub fn MonitorReport::json(Self) -> @json.Json
+
 #derive(@debug.Debug)
 pub(all) struct NetworkReport {
   tick : Int32
@@ -202,6 +230,40 @@ pub(all) struct NetworkReport {
   closed_cells : Int32
 }
 pub fn NetworkReport::json(Self) -> @json.Json
+
+#derive(Eq, @debug.Debug)
+pub(all) struct ObservationFrame {
+  tick : Int32
+  positions : Array[PositionReport]
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct ObservationIssue {
+  kind : ObservationKind
+  tick : Int32
+  vehicle : String
+  other : String?
+  observed : Int32?
+  expected : Int32?
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) enum ObservationKind {
+  MissingPosition
+  InvalidPosition
+  ScheduleDeviation
+  IllegalTransition
+  ObservedCollision
+  ObservedSwap
+}
+
+pub(all) struct ObservationLog {
+  first_tick : Int32
+  last_tick : Int32
+  issue_limit : Int32
+  frames : Array[ObservationFrame]
+}
+pub fn ObservationLog::from_json(@json.Json) -> Self raise InputError
 
 pub(all) struct PairedSummary {
   group : String
@@ -236,6 +298,12 @@ pub(all) enum Planner {
 }
 pub fn Planner::from_name(String) -> Self raise InputError
 pub fn Planner::name(Self) -> String
+
+#derive(Eq, @debug.Debug)
+pub(all) struct PositionReport {
+  vehicle : String
+  cell : Int32
+}
 
 pub struct Problem {
   width : Int32
