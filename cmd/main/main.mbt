@@ -76,8 +76,10 @@ fn measure(
   let result = match algorithm {
     "cbs" => @fleet.solve_cbs(problem, budget).json()
     "priority" => @fleet.solve_prioritized(problem, budget).json()
+    "interval" => @fleet.solve_interval_priority(problem, budget).json()
     "hybrid" => @fleet.solve_hybrid(problem, budget).json()
-    _ => raise @fleet.Invalid("solver must be cbs, priority or hybrid")
+    _ =>
+      raise @fleet.Invalid("solver must be cbs, priority, interval or hybrid")
   }
   let elapsed = now_ms() - start
   guard result is Object(fields) else { abort("expected result") }

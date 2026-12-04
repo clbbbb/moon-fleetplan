@@ -27,6 +27,8 @@ pub fn solve_cbs(Problem, Int32) -> SolveResult
 
 pub fn solve_hybrid(Problem, Int32) -> HybridResult
 
+pub fn solve_interval_priority(Problem, Int32) -> SolveResult
+
 pub fn solve_prioritized(Problem, Int32) -> SolveResult
 
 pub fn verify(Problem, Array[Array[Int32]]) -> Verification

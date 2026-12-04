@@ -184,13 +184,21 @@ pub fn solve_prioritized(
   problem : Problem,
   maximum_expansions : Int32,
 ) -> SolveResult {
+  prioritize(problem, maximum_expansions, shortest)
+}
+
+///|
+fn prioritize(
+  problem : Problem,
+  maximum_expansions : Int32,
+  search : (Problem, Agent, FixedArray[Int32], Rules, Limits) -> SingleResult,
+) -> SolveResult {
   let limits = { expansions: 0, maximum: maximum_expansions, }
   let rules = Rules::empty()
   let paths = []
   for i in 0..<problem.agents.length() {
     let agent = problem.agents[i]
-    match
-      shortest(problem, agent, distance(problem, agent.goal), rules, limits) {
+    match search(problem, agent, distance(problem, agent.goal), rules, limits) {
       Limited => return BudgetExceeded(limits.expansions)
       Exhausted => return PriorityFailed(i, limits.expansions)
       Route(path) => {
