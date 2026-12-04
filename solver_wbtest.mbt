@@ -56,3 +56,18 @@ test "independent verification rejects opposite edge traversal" {
   assert_eq(issue.kind, "swap")
   assert_eq(issue.tick, 1)
 }
+
+///|
+test "independent verifier checks closures even after the last vehicle arrives" {
+  let scenario = Problem::new(
+    ["..."],
+    [{ id: "A", start: 0, goal: 1, }],
+    [{ cell: 1, start: 50, end: 51, }],
+    100,
+  )
+  guard verify(scenario, [[0, 1]]) is Violation(issue) else {
+    fail("late closure missed")
+  }
+  assert_eq(issue.kind, "blocked")
+  assert_eq(issue.tick, 50)
+}

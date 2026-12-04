@@ -69,7 +69,13 @@ pub fn verify(problem : Problem, paths : Array[Array[Int32]]) -> Verification {
     sum_of_costs += finish
     makespan = @cmp.maximum(makespan, finish)
   }
-  for tick in 0..<=problem.horizon {
+  // Once every candidate is stationary and closures have expired, the
+  // checked positions and edges remain valid for the rest of the horizon.
+  let mut final_tick = makespan
+  for closure in problem.closures {
+    final_tick = @cmp.maximum(final_tick, closure.end)
+  }
+  for tick in 0..<=final_tick {
     let occupied : Map[Int32, Int32] = Map([])
     let edges : Map[(Int32, Int32), Int32] = Map([])
     for i in 0..<paths.length() {
