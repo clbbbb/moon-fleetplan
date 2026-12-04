@@ -7,6 +7,8 @@ import {
 }
 
 // Values
+pub fn analyze_network(Problem, Int32) -> NetworkReport raise InputError
+
 pub fn analyze_traffic(Problem, Array[Array[Int32]]) -> TrafficReport raise InputError
 
 pub fn closures_from_json(@json.Json) -> Array[Closure] raise InputError
@@ -62,6 +64,14 @@ pub(all) struct AgentImpact {
 }
 
 #derive(Eq, @debug.Debug)
+pub(all) struct AgentReachability {
+  id : String
+  start_component : Int32?
+  goal_component : Int32?
+  can_cross : Bool
+}
+
+#derive(Eq, @debug.Debug)
 pub(all) struct AssignedJob {
   vehicle : String
   job : String
@@ -74,6 +84,14 @@ pub(all) struct AssignedJob {
 pub(all) enum AssignmentObjective {
   MinimumTotalDistance
   MinimumWorstDistance
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct Bridge {
+  first : Int32
+  second : Int32
+  smaller_side : Int32
+  larger_side : Int32
 }
 
 #derive(@debug.Debug)
@@ -102,6 +120,14 @@ pub(all) struct ClosureImpact {
   changes : Array[AgentImpact]
 }
 pub fn ClosureImpact::json(Self) -> @json.Json
+
+#derive(Eq, @debug.Debug)
+pub(all) struct CutCell {
+  cell : Int32
+  partitions : Int32
+  largest_side : Int32
+  smallest_side : Int32
+}
 
 #derive(Eq, @debug.Debug)
 pub(all) struct Destination {
@@ -163,6 +189,18 @@ pub(all) struct Metrics {
   makespan : Int32
 }
 
+#derive(@debug.Debug)
+pub(all) struct NetworkReport {
+  tick : Int32
+  components : Array[RoadComponent]
+  bottlenecks : Array[CutCell]
+  bridges : Array[Bridge]
+  vehicles : Array[AgentReachability]
+  open_cells : Int32
+  closed_cells : Int32
+}
+pub fn NetworkReport::json(Self) -> @json.Json
+
 pub struct Problem {
   width : Int32
   height : Int32
@@ -212,6 +250,15 @@ pub(all) struct ReplanAgent {
   old_arrival : Int32
   new_arrival : Int32?
   first_changed_tick : Int32?
+}
+
+#derive(Eq, @debug.Debug)
+pub(all) struct RoadComponent {
+  first_cell : Int32
+  cells : Int32
+  edges : Int32
+  dead_ends : Int32
+  junctions : Int32
 }
 
 #derive(@debug.Debug)
