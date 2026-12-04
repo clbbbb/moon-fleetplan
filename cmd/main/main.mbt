@@ -1,0 +1,157 @@
+///|
+extern "js" fn input(path : String) -> Bytes? =
+  #| path => {
+  #|   const fs = require("node:fs");
+  #|   let fd;
+  #|   try {
+  #|     fd = fs.openSync(path, fs.constants.O_RDONLY | fs.constants.O_NONBLOCK);
+  #|     const stat = fs.fstatSync(fd);
+  #|     if (!stat.isFile() || stat.size > 16000000) return undefined;
+  #|     const bytes = Buffer.alloc(stat.size);
+  #|     let offset = 0;
+  #|     while (offset < bytes.length) {
+  #|       const read = fs.readSync(fd, bytes, offset, bytes.length - offset);
+  #|       if (!read) return undefined;
+  #|       offset += read;
+  #|     }
+  #|     return bytes;
+  #|   } catch (_) {
+  #|     return undefined;
+  #|   } finally {
+  #|     if (fd !== undefined) fs.closeSync(fd);
+  #|   }
+  #| }
+
+///|
+extern "js" fn fail_command(message : String, status : Int32) -> Unit =
+  #| (message, status) => { process.stderr.write(message + "\n"); process.exitCode = status; }
+
+///|
+extern "js" fn now_ms() -> Double =
+  #| () => performance.now()
+
+///|
+fn read_text(path : String) -> String raise @fleet.InputError {
+  guard input(path) is Some(bytes) else {
+    raise @fleet.Invalid("unable to read bounded regular file: " + path)
+  }
+  @utf8.decode(bytes[:]) catch {
+    _ => raise @fleet.Invalid("file is not UTF-8: " + path)
+  }
+}
+
+///|
+fn load_json(path : String) -> Json raise @fleet.InputError {
+  @json.parse(read_text(path)) catch {
+    _ => raise @fleet.Invalid("invalid JSON: " + path)
+  }
+}
+
+///|
+fn parse_nat(text : String) -> Int32 raise @fleet.InputError {
+  let mut value = 0
+  guard !text.is_empty() else {
+    raise @fleet.Invalid("expected unsigned integer")
+  }
+  for c in text {
+    guard c >= '0' && c <= '9' && value < 100000000 else {
+      raise @fleet.Invalid("invalid unsigned integer: " + text)
+    }
+    value = value * 10 + c.to_int() - '0'.to_int()
+  }
+  value
+}
+
+///|
+fn measure(
+  problem : @fleet.Problem,
+  algorithm : String,
+  budget : Int32,
+) -> Json raise @fleet.InputError {
+  let start = now_ms()
+  let result = match algorithm {
+    "cbs" => @fleet.solve_cbs(problem, budget)
+    "priority" => @fleet.solve_prioritized(problem, budget)
+    _ => raise @fleet.Invalid("solver must be cbs or priority")
+  }
+  let elapsed = now_ms() - start
+  guard result.json() is Object(fields) else { abort("expected result") }
+  fields["algorithm"] = Json::string(algorithm)
+  fields["elapsed_ms"] = Json::number(elapsed)
+  Json::object(fields)
+}
+
+///|
+fn compare(
+  problem : @fleet.Problem,
+  budget : Int32,
+) -> Json raise @fleet.InputError {
+  Json::object(
+    Map([
+      ("agents", Json::number(problem.agents.length().to_double())),
+      ("horizon", Json::number(problem.horizon.to_double())),
+      ("priority", measure(problem, "priority", budget)),
+      ("cbs", measure(problem, "cbs", budget)),
+    ]),
+  )
+}
+
+///|
+fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
+  match args {
+    ["plan", solver, problem, limit] =>
+      println(
+        measure(
+          @fleet.Problem::from_json(load_json(problem)),
+          solver,
+          parse_nat(limit),
+        ).stringify(),
+      )
+    ["verify", problem, routes] => {
+      let checked = @fleet.verify(
+        @fleet.Problem::from_json(load_json(problem)),
+        @fleet.paths_from_json(load_json(routes)),
+      )
+      println(checked.json().stringify())
+      if checked is Violation(_) {
+        fail_command("trajectory rejected", 2)
+      }
+    }
+    ["compare", problem, limit] =>
+      println(
+        compare(@fleet.Problem::from_json(load_json(problem)), parse_nat(limit)).stringify(),
+      )
+    ["movingai", map, scene, count, horizon] =>
+      println(
+        @fleet.import_movingai(
+          read_text(map),
+          read_text(scene),
+          parse_nat(count),
+          parse_nat(horizon),
+        )
+        .json()
+        .stringify(),
+      )
+    ["benchmark", map, scene, count, horizon, limit] => {
+      let problem = @fleet.import_movingai(
+        read_text(map),
+        read_text(scene),
+        parse_nat(count),
+        parse_nat(horizon),
+      )
+      println(compare(problem, parse_nat(limit)).stringify())
+    }
+    [] | ["--help"] =>
+      println(
+        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
+      )
+    _ => raise @fleet.Invalid("unknown command or argument count; use --help")
+  }
+}
+
+///|
+fn main {
+  execute(@env.args()[2:]) catch {
+    @fleet.Invalid(message) => fail_command(message, 1)
+  }
+}

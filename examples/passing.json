@@ -1,0 +1,7 @@
+{
+  "version": 1,
+  "rows": ["...", "#.#"],
+  "agents": [{"id": "A", "start": 0, "goal": 2}, {"id": "B", "start": 2, "goal": 0}],
+  "closures": [],
+  "horizon": 8
+}

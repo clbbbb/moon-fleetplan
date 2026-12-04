@@ -3,9 +3,14 @@ package "clbbbb/moon-fleetplan"
 
 import {
   "moonbitlang/core/debug",
+  "moonbitlang/core/json",
 }
 
 // Values
+pub fn import_movingai(String, String, Int32, Int32) -> Problem raise InputError
+
+pub fn paths_from_json(@json.Json) -> Array[Array[Int32]] raise InputError
+
 pub fn solve_cbs(Problem, Int32) -> SolveResult
 
 pub fn solve_prioritized(Problem, Int32) -> SolveResult
@@ -54,6 +59,8 @@ pub struct Problem {
   horizon : Int32
   // private fields
 }
+pub fn Problem::from_json(@json.Json) -> Self raise InputError
+pub fn Problem::json(Self) -> @json.Json
 pub fn Problem::new(Array[String], Array[Agent], Array[Closure], Int32) -> Self raise InputError
 
 #derive(@debug.Debug)
@@ -63,12 +70,14 @@ pub(all) enum SolveResult {
   PriorityFailed(Int32, Int32)
   BudgetExceeded(Int32)
 }
+pub fn SolveResult::json(Self) -> @json.Json
 
 #derive(Eq, @debug.Debug)
 pub(all) enum Verification {
   Valid(Metrics)
   Violation(Issue)
 }
+pub fn Verification::json(Self) -> @json.Json
 
 // Type aliases
 
