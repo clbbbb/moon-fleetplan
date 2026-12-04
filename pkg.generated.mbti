@@ -19,6 +19,8 @@ pub fn replay_json(Problem, Array[Array[Int32]]) -> @json.Json raise InputError
 
 pub fn solve_cbs(Problem, Int32) -> SolveResult
 
+pub fn solve_hybrid(Problem, Int32) -> HybridResult
+
 pub fn solve_prioritized(Problem, Int32) -> SolveResult
 
 pub fn verify(Problem, Array[Array[Int32]]) -> Verification
@@ -63,6 +65,15 @@ pub(all) struct ClosureImpact {
   changes : Array[AgentImpact]
 }
 pub fn ClosureImpact::json(Self) -> @json.Json
+
+#derive(@debug.Debug)
+pub(all) struct HybridResult {
+  priority : SolveResult
+  cbs : SolveResult
+  selected : SolveResult
+  optimal_within_horizon : Bool
+}
+pub fn HybridResult::json(Self) -> @json.Json
 
 #derive(Eq, @debug.Debug)
 pub(all) struct Issue {

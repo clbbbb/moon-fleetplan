@@ -70,12 +70,13 @@ fn measure(
 ) -> Json raise @fleet.InputError {
   let start = now_ms()
   let result = match algorithm {
-    "cbs" => @fleet.solve_cbs(problem, budget)
-    "priority" => @fleet.solve_prioritized(problem, budget)
-    _ => raise @fleet.Invalid("solver must be cbs or priority")
+    "cbs" => @fleet.solve_cbs(problem, budget).json()
+    "priority" => @fleet.solve_prioritized(problem, budget).json()
+    "hybrid" => @fleet.solve_hybrid(problem, budget).json()
+    _ => raise @fleet.Invalid("solver must be cbs, priority or hybrid")
   }
   let elapsed = now_ms() - start
-  guard result.json() is Object(fields) else { abort("expected result") }
+  guard result is Object(fields) else { abort("expected result") }
   fields["algorithm"] = Json::string(algorithm)
   fields["elapsed_ms"] = Json::number(elapsed)
   Json::object(fields)
