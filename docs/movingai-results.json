@@ -1,0 +1,359 @@
+{
+  "seeds": [
+    1,
+    2,
+    3
+  ],
+  "horizon": 256,
+  "budget": 20000,
+  "results": [
+    {
+      "map": "empty-16-16",
+      "agents": 4,
+      "paired_solutions": 3,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 17.423
+      },
+      "cbs": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 5.1
+      },
+      "paired_soc": {
+        "priority": 156,
+        "cbs": 156
+      },
+      "paired_makespan": {
+        "priority": 59,
+        "cbs": 59
+      }
+    },
+    {
+      "map": "empty-16-16",
+      "agents": 8,
+      "paired_solutions": 3,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 26.58
+      },
+      "cbs": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 19.161
+      },
+      "paired_soc": {
+        "priority": 290,
+        "cbs": 290
+      },
+      "paired_makespan": {
+        "priority": 59,
+        "cbs": 59
+      }
+    },
+    {
+      "map": "empty-16-16",
+      "agents": 16,
+      "paired_solutions": 1,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 36.071
+      },
+      "cbs": {
+        "solved": 1,
+        "attempted": 3,
+        "budget_exceeded": 2,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 169.54
+      },
+      "paired_soc": {
+        "priority": 155,
+        "cbs": 152
+      },
+      "paired_makespan": {
+        "priority": 20,
+        "cbs": 20
+      }
+    },
+    {
+      "map": "empty-16-16",
+      "agents": 32,
+      "paired_solutions": 0,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 63.572
+      },
+      "cbs": {
+        "solved": 0,
+        "attempted": 3,
+        "budget_exceeded": 3,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 216.382
+      },
+      "paired_soc": {
+        "priority": null,
+        "cbs": null
+      },
+      "paired_makespan": {
+        "priority": null,
+        "cbs": null
+      }
+    },
+    {
+      "map": "room-32-32-4",
+      "agents": 4,
+      "paired_solutions": 3,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 23.126
+      },
+      "cbs": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 5.303
+      },
+      "paired_soc": {
+        "priority": 368,
+        "cbs": 365
+      },
+      "paired_makespan": {
+        "priority": 123,
+        "cbs": 123
+      }
+    },
+    {
+      "map": "room-32-32-4",
+      "agents": 8,
+      "paired_solutions": 1,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 33.558
+      },
+      "cbs": {
+        "solved": 1,
+        "attempted": 3,
+        "budget_exceeded": 2,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 83.341
+      },
+      "paired_soc": {
+        "priority": 258,
+        "cbs": 258
+      },
+      "paired_makespan": {
+        "priority": 43,
+        "cbs": 43
+      }
+    },
+    {
+      "map": "room-32-32-4",
+      "agents": 16,
+      "paired_solutions": 0,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 46.287
+      },
+      "cbs": {
+        "solved": 0,
+        "attempted": 3,
+        "budget_exceeded": 3,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 141.874
+      },
+      "paired_soc": {
+        "priority": null,
+        "cbs": null
+      },
+      "paired_makespan": {
+        "priority": null,
+        "cbs": null
+      }
+    },
+    {
+      "map": "room-32-32-4",
+      "agents": 32,
+      "paired_solutions": 0,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 83.168
+      },
+      "cbs": {
+        "solved": 0,
+        "attempted": 3,
+        "budget_exceeded": 3,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 152.187
+      },
+      "paired_soc": {
+        "priority": null,
+        "cbs": null
+      },
+      "paired_makespan": {
+        "priority": null,
+        "cbs": null
+      }
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "agents": 4,
+      "paired_solutions": 3,
+      "priority": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 30.471
+      },
+      "cbs": {
+        "solved": 3,
+        "attempted": 3,
+        "budget_exceeded": 0,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 9.779
+      },
+      "paired_soc": {
+        "priority": 1023,
+        "cbs": 1023
+      },
+      "paired_makespan": {
+        "priority": 491,
+        "cbs": 491
+      }
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "agents": 8,
+      "paired_solutions": 2,
+      "priority": {
+        "solved": 2,
+        "attempted": 3,
+        "budget_exceeded": 1,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 37.255
+      },
+      "cbs": {
+        "solved": 2,
+        "attempted": 3,
+        "budget_exceeded": 1,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 14.274
+      },
+      "paired_soc": {
+        "priority": 1127,
+        "cbs": 1127
+      },
+      "paired_makespan": {
+        "priority": 351,
+        "cbs": 351
+      }
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "agents": 16,
+      "paired_solutions": 0,
+      "priority": {
+        "solved": 1,
+        "attempted": 3,
+        "budget_exceeded": 2,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 116.66
+      },
+      "cbs": {
+        "solved": 0,
+        "attempted": 3,
+        "budget_exceeded": 3,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 100.304
+      },
+      "paired_soc": {
+        "priority": null,
+        "cbs": null
+      },
+      "paired_makespan": {
+        "priority": null,
+        "cbs": null
+      }
+    },
+    {
+      "map": "warehouse-10-20-10-2-1",
+      "agents": 32,
+      "paired_solutions": 0,
+      "priority": {
+        "solved": 0,
+        "attempted": 3,
+        "budget_exceeded": 3,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 117.979
+      },
+      "cbs": {
+        "solved": 0,
+        "attempted": 3,
+        "budget_exceeded": 3,
+        "unsolved_within_horizon": 0,
+        "priority_failed": 0,
+        "elapsed_median_ms": 125.028
+      },
+      "paired_soc": {
+        "priority": null,
+        "cbs": null
+      },
+      "paired_makespan": {
+        "priority": null,
+        "cbs": null
+      }
+    }
+  ]
+}
