@@ -176,6 +176,21 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
         .json()
         .stringify(),
       )
+    ["retry", problem, limit, .. orders] => {
+      let sequence = []
+      for order in orders {
+        sequence.push(@fleet.FleetOrder::from_name(order))
+      }
+      println(
+        @fleet.solve_priority_retries(
+          @fleet.Problem::from_json(load_json(problem)),
+          parse_nat(limit),
+          sequence,
+        )
+        .json()
+        .stringify(),
+      )
+    }
     ["monitor", problem, routes, observed] => {
       let log = @fleet.ObservationLog::from_json(load_json(observed))
       println(
@@ -246,7 +261,7 @@ fn execute(args : ArrayView[String]) -> Unit raise @fleet.InputError {
     }
     [] | ["--help"] =>
       println(
-        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nimpact PROBLEM CLOSURES LIMIT\ndispatch OBJECTIVE INPUT LIMIT\nwaves INPUT LIMIT\nrepair PROBLEM ROUTES TICK CLOSURES LIMIT\nmonitor PROBLEM ROUTES OBSERVATIONS\nsuite INPUT\nnetwork PROBLEM TICK\ntraffic PROBLEM ROUTES\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
+        "plan SOLVER PROBLEM LIMIT\nverify PROBLEM ROUTES\ncompare PROBLEM LIMIT\nimpact PROBLEM CLOSURES LIMIT\ndispatch OBJECTIVE INPUT LIMIT\nwaves INPUT LIMIT\nrepair PROBLEM ROUTES TICK CLOSURES LIMIT\nretry PROBLEM LIMIT ORDER...\nmonitor PROBLEM ROUTES OBSERVATIONS\nsuite INPUT\nnetwork PROBLEM TICK\ntraffic PROBLEM ROUTES\nreplay PROBLEM ROUTES\nmovingai MAP SCENE COUNT HORIZON\nbenchmark MAP SCENE COUNT HORIZON LIMIT",
       )
     _ => raise @fleet.Invalid("unknown command or argument count; use --help")
   }

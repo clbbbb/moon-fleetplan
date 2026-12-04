@@ -39,6 +39,8 @@ pub fn solve_interval_priority(Problem, Int32) -> SolveResult
 
 pub fn solve_prioritized(Problem, Int32) -> SolveResult
 
+pub fn solve_priority_retries(Problem, Int32, Array[FleetOrder]) -> RetryReport raise InputError
+
 pub fn verify(Problem, Array[Array[Int32]]) -> Verification
 
 pub fn with_closures(Problem, Array[Closure]) -> Problem raise InputError
@@ -168,6 +170,17 @@ pub(all) struct EdgeLoad {
   direction_changes : Int32
   shortest_gap : Int32?
 }
+
+#derive(Eq, @debug.Debug)
+pub(all) enum FleetOrder {
+  InputOrder
+  LongestFirst
+  BottleneckFirst
+  ShortestFirst
+  ReverseInput
+}
+pub fn FleetOrder::from_name(String) -> Self raise InputError
+pub fn FleetOrder::name(Self) -> String
 
 #derive(@debug.Debug)
 pub(all) struct HybridResult {
@@ -305,6 +318,12 @@ pub(all) struct PositionReport {
   cell : Int32
 }
 
+pub(all) struct PriorityAttempt {
+  order : FleetOrder
+  budget : Int32
+  result : SolveResult
+}
+
 pub struct Problem {
   width : Int32
   height : Int32
@@ -355,6 +374,14 @@ pub(all) struct ReplanAgent {
   new_arrival : Int32?
   first_changed_tick : Int32?
 }
+
+pub(all) struct RetryReport {
+  attempts : Array[PriorityAttempt]
+  chosen : FleetOrder?
+  result : SolveResult
+  expansions : Int32
+}
+pub fn RetryReport::json(Self) -> @json.Json
 
 #derive(Eq, @debug.Debug)
 pub(all) struct RoadComponent {
