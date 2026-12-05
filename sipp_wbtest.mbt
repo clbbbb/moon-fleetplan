@@ -37,3 +37,24 @@ test "safe intervals agree with time expansion across closure timings" {
     }
   }
 }
+
+///|
+test "safe interval fast path honors both reservations and closures" {
+  let site = Problem::new(
+    ["..."],
+    [{ id: "A", start: 0, goal: 2, }],
+    [{ cell: 1, start: 2, end: 3, }],
+    8,
+  )
+  let rules = Rules::empty()
+  rules.forbid_cell(1, 4)
+  rules.forbid_cell(2, 0)
+  assert_eq(safe_windows(site, rules, 0).length(), 1)
+  let combined = safe_windows(site, rules, 1)
+  assert_eq(combined.map(window => (window.first, window.last)), [
+    (0, 1),
+    (5, 8),
+  ])
+  let reserved = safe_windows(site, rules, 2)
+  assert_eq(reserved.map(window => (window.first, window.last)), [(1, 8)])
+}

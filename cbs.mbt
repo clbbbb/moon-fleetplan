@@ -29,7 +29,7 @@ fn constraints_for(constraints : Array[Constraint], agent : Int32) -> Rules {
       continue
     }
     if c.from == -1 {
-      rules.vertices.insert((c.cell, c.tick))
+      rules.forbid_cell(c.cell, c.tick)
     } else {
       rules.edges.insert((c.from, c.cell, c.tick))
     }

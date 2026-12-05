@@ -23,6 +23,7 @@ pub struct Problem {
   priv links : Array[Array[Int32]]
   priv blocked : FixedArray[Bool]
   priv closed : Set[(Int32, Int32)]
+  priv closure_cells : Set[Int32]
 }
 
 ///|
@@ -99,6 +100,7 @@ pub fn Problem::new(
     goals.insert(agent.goal)
   }
   let closed : Set[(Int32, Int32)] = Set([])
+  let closure_cells : Set[Int32] = Set([])
   let mut closure_steps = 0
   for item in closures {
     guard item.cell >= 0 &&
@@ -113,6 +115,7 @@ pub fn Problem::new(
     guard closure_steps <= 1000000 else {
       raise Invalid("closure step limit exceeded")
     }
+    closure_cells.insert(item.cell)
     for t in item.start..<=item.end {
       closed.insert((item.cell, t))
     }
@@ -132,6 +135,7 @@ pub fn Problem::new(
     links,
     blocked,
     closed,
+    closure_cells,
   }
 }
 

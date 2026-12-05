@@ -55,12 +55,19 @@ priv struct Limits {
 ///|
 priv struct Rules {
   vertices : Set[(Int32, Int32)]
+  occupied_cells : Set[Int32]
   edges : Set[(Int32, Int32, Int32)]
 }
 
 ///|
 fn Rules::empty() -> Rules {
-  { vertices: Set([]), edges: Set([]), }
+  { vertices: Set([]), occupied_cells: Set([]), edges: Set([]), }
+}
+
+///|
+fn Rules::forbid_cell(self : Rules, cell : Int32, tick : Int32) -> Unit {
+  self.vertices.insert((cell, tick))
+  self.occupied_cells.insert(cell)
 }
 
 ///|
@@ -205,7 +212,7 @@ fn prioritize(
         paths.push(path)
         for tick in 0..<=problem.horizon {
           let cell = location(path, tick)
-          rules.vertices.insert((cell, tick))
+          rules.forbid_cell(cell, tick)
           if tick > 0 {
             rules.edges.insert((cell, location(path, tick - 1), tick))
           }

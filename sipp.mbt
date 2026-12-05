@@ -30,6 +30,13 @@ fn safe_windows(
   rules : Rules,
   cell : Int32,
 ) -> Array[SafeWindow] {
+  if !problem.walkable(cell) {
+    return []
+  }
+  if !problem.closure_cells.contains(cell) &&
+    !rules.occupied_cells.contains(cell) {
+    return [{ first: 0, last: problem.horizon, }]
+  }
   let result = []
   let mut beginning = -1
   for tick in 0..<=problem.horizon {
