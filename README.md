@@ -2,6 +2,12 @@
 
 MoonBit 多车路径规划、调度和轨迹验算库。支持四邻接栅格、原地等待、临时封闭以及终点持续占用。输入地图与车辆任务，输出可验证和回放的逐步路线。
 
+## Mooncakes
+
+```sh
+moon add clbbbb/moon-fleetplan@0.1.0
+```
+
 ## 启动
 
 需要 MoonBit 工具链以及 Node.js。先构建 JS 命令行，测试数据位于 `examples/`。
