@@ -5,7 +5,7 @@ MoonBit 多车路径规划、调度和轨迹验算库。支持四邻接栅格、
 ## Mooncakes
 
 ```sh
-moon add clbbbb/moon-fleetplan@0.1.0
+moon add clbbbb/moon-fleetplan@0.1.1
 ```
 
 ## 启动

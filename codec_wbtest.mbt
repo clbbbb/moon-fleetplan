@@ -25,3 +25,17 @@ test "replay reconstructs valid routes and flags waiting ticks" {
   }
   assert_eq(track["wait_ticks"], Json::array([Json::number(1.0)]))
 }
+
+///|
+test "Moving AI rejects extra rows but accepts trailing blank lines" {
+  let head = "type octile\nheight 1\nwidth 2\nmap\n..\n"
+  let scene = "version 1\n0 test.map 2 1 0 0 1 0 1.0\n"
+  assert_eq(import_movingai(head + "\n", scene, 1, 3).height, 1)
+  let invalid = try {
+    ignore(import_movingai(head + "..\n", scene, 1, 3))
+    false
+  } catch {
+    Invalid(_) => true
+  }
+  assert_true(invalid)
+}

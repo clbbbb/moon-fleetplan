@@ -80,6 +80,11 @@ pub fn import_movingai(
     }
     rows.push(rendered.to_string())
   }
+  for extra in (height + 4)..<lines.length() {
+    guard words(lines[extra]).is_empty() else {
+      raise Invalid("map contains extra rows beyond its declared height")
+    }
+  }
   let records = scenario.split("\n").map(line => line.to_owned()).collect()
   guard !records.is_empty() && words(records[0]) == ["version", "1"] else {
     raise Invalid("expected Moving AI scenario version 1")

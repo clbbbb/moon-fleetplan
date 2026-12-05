@@ -94,17 +94,21 @@ fn validate_dispatch(input : Dispatch) -> Problem raise InputError {
 
 ///|
 fn assignment_costs(site : Problem, input : Dispatch) -> Array[Array[Int32]] {
-  let per_job = input.jobs.map(job => distance(site, job.cell))
-  input.vehicles.map(vehicle => {
-    input.jobs.mapi((index, job) => {
-      let steps = per_job[index][vehicle.start]
-      if steps < 0 || steps > site.horizon || !eligible(vehicle, job) {
-        -1
-      } else {
-        steps
-      }
-    })
+  let costs = Array::makei(input.vehicles.length(), _ => {
+    Array::make(input.jobs.length(), -1)
   })
+  for column in 0..<input.jobs.length() {
+    let job = input.jobs[column]
+    let distances = distance(site, job.cell)
+    for row in 0..<input.vehicles.length() {
+      let vehicle = input.vehicles[row]
+      let steps = distances[vehicle.start]
+      if steps >= 0 && steps <= site.horizon && eligible(vehicle, job) {
+        costs[row][column] = steps
+      }
+    }
+  }
+  costs
 }
 
 ///|

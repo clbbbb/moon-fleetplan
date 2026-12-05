@@ -94,7 +94,9 @@ pub fn verify(problem : Problem, paths : Array[Array[Int32]]) -> Verification {
       if tick > 0 {
         let previous = location(paths[i], tick - 1)
         if previous != cell {
-          if !problem.links[previous].contains(cell) {
+          let dx = (previous % problem.width - cell % problem.width).abs()
+          let dy = (previous / problem.width - cell / problem.width).abs()
+          if dx + dy != 1 {
             return Violation({
               kind: "illegal_move",
               tick,

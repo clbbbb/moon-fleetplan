@@ -98,3 +98,18 @@ test "an early trajectory violation precedes an unrelated wrong goal" {
   assert_eq(issue.tick, 1)
   assert_eq(issue.agent, 1)
 }
+
+///|
+test "verifier rejects a linear index step across a row boundary" {
+  let site = Problem::new(
+    ["...", "..."],
+    [{ id: "A", start: 2, goal: 3, }],
+    [],
+    4,
+  )
+  guard verify(site, [[2, 3]]) is Violation(issue) else {
+    fail("invalid move accepted")
+  }
+  assert_eq(issue.kind, "illegal_move")
+  assert_eq(issue.tick, 1)
+}
