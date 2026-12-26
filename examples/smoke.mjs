@@ -9,6 +9,16 @@ const closed = "examples/closed.json";
 const run = (...args) => JSON.parse(execFileSync(process.execPath, [cli, ...args], { encoding: "utf8" }));
 const folder = mkdtempSync(join(tmpdir(), "fleetplan-"));
 try {
+  const bottleneck = join(folder, "bottleneck.json");
+  const problem = {version: 1, rows: ["..."], horizon: 6, closures: [],
+    agents: [{id: "A", start: 0, goal: 2}, {id: "B", start: 2, goal: 0}]};
+  for (const row of ["...", ".#."]) {
+    problem.rows = [row];
+    writeFileSync(bottleneck, JSON.stringify(problem));
+    const result = run("compare", bottleneck, "10000");
+    assert.notEqual(result.cbs.status, "solved");
+    assert.notEqual(result.priority.status, "solved");
+  }
   const plan = run("plan", "cbs", open, "10000");
   const path = join(folder, "routes.json");
   assert.equal(plan.sum_of_costs, 7);
