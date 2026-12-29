@@ -59,6 +59,19 @@ def run_suite(args):
         return json.loads(check_output(["node", str(CLI), "suite", str(manifest)]))
 
 
+def verify_suite(actual, reference):
+    """Only wall-clock time is machine dependent."""
+    def normalized(report):
+        if len(report["trials"]) != 144 or len(report["comparisons"]) != 36:
+            raise ValueError("expected the complete 36-case, four-planner suite")
+        return {**report, **{
+            key: [{k: v for k, v in row.items() if k != "elapsed_ms"} for row in report[key]]
+            for key in ("trials", "summaries")
+        }}
+    if normalized(actual) != normalized(reference):
+        raise ValueError("planner outcomes, costs, expansions or comparisons changed")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("data", type=Path)
@@ -67,9 +80,16 @@ def main():
     parser.add_argument("--horizon", type=int, default=256)
     parser.add_argument("--budget", type=int, default=20000)
     parser.add_argument("--suite", action="store_true", help="compare all four planners")
+    parser.add_argument("--verify", action="store_true", help="compare the default suite to the published results")
     args = parser.parse_args()
+    if args.verify and not args.suite:
+        parser.error("--verify requires --suite")
     if args.suite:
-        print(json.dumps(run_suite(args), indent=2))
+        report = run_suite(args)
+        if args.verify:
+            reference = Path(__file__).resolve().parents[1] / "docs/planner-suite-results.json"
+            verify_suite(report, json.loads(reference.read_text(encoding="utf8")))
+        print(json.dumps(report, indent=2))
         return
     results = []
     for name in MAPS:

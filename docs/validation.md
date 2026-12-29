@@ -11,4 +11,6 @@
 
 安全区间预约表在这批仓库实例中额外完成 6 个，两种预约表在另外 30 个实例中均成功。展开单位随算法而异。时空 A* 展开格子与时间组合，安全区间以连续可用时间段表示状态，CBS 同时消耗高层冲突节点和底层状态预算。相同展开上限仅用于本次预算设置，墙钟耗时另见原始报告。样本是公开仿真地图及起终点场景。
 
-复现命令为 `python -B examples/benchmark.py bench-data --suite`。运行前构建 JS CLI，并将 [Moving AI 地图和随机场景](https://movingai.com/benchmarks/mapf/) 解压到 `bench-data`。本次原始输出见 [planner-suite-results.json](planner-suite-results.json)。
+复现命令为 `python -B examples/benchmark.py bench-data --suite --verify`。运行前构建 JS CLI，并将 [Moving AI 地图和随机场景](https://movingai.com/benchmarks/mapf/) 解压到 `bench-data`。本次原始输出见 [planner-suite-results.json](planner-suite-results.json)。
+
+2026 年 12 月 29 日复跑了全部 144 次规划。逐条比较 144 条运行记录、48 条分组汇总和 36 条配对比较，只有 elapsed_ms 随机器变化。--verify 保留求解状态、代价、展开次数和配对结果的比较，缺少场景或结果变化会以非零状态退出。
